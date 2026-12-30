@@ -1,22 +1,30 @@
-# Integración continua: se ejecuta en cada pull request hacia main.
-# Este workflow NO puede obtener credenciales de AWS:
-#   - no declara «id-token: write», así que no puede pedir un token OIDC;
-#   - aunque alguien lo añadiera en su rama, el «sub» del token sería
-#     «…:pull_request» y ningún rol de AWS confía en ese valor.
-name: CI · pull request
+name: CI
 
 on:
+  push:
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
 
-# Si se suben más commits a la misma PR, se cancela la ejecución anterior.
 concurrency:
-  group: ci-pr-${{ github.event.pull_request.number }}
+  group: ci-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
   comprobaciones:
     uses: ./.github/workflows/comprobaciones.yml
+
+  resultado:
+    name: CI obligatoria
+    needs: comprobaciones
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Exigir todas las comprobaciones correctas
+        env:
+          RESULTADO: ${{ needs.comprobaciones.result }}
+        run: test "$RESULTADO" = success

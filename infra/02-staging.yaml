@@ -104,7 +104,7 @@ Resources:
           FromPort: 8000
           ToPort: 8000
           CidrIp: !Ref AllowedCidr
-          Description: profesor
+          Description: acceso-local-del-laboratorio
       SecurityGroupEgress:
         - IpProtocol: tcp
           FromPort: 443

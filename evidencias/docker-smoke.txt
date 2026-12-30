@@ -1,0 +1,7 @@
+GET /health -> {"estado":"ok","version":"s18-validacion-local","modo":"demo"}
+POST /clasificar -> {"modo":"demo","modelo":"reglas-demo","version":"s18-validacion-local","request_id":"6662d059-56ba-4dc6-a190-a113cfbc4037","resultado":{"categoria":"acceso","prioridad":"media","respuesta":"Respuesta simulada: revisa el caso y aporta un identificador ficticio."}}
+POST /clasificar con texto vacío -> 422
+SMOKE CORRECTO: versión s18-validacion-local, modo demo
+curl: (52) Empty reply from server
+
+exit_code=0
