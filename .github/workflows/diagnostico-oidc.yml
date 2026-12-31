@@ -3,6 +3,7 @@
 # No asume ningún rol ni toca AWS. El token nunca se imprime: solo sus claims, que no
 # son secretos.
 name: Diagnóstico · OIDC
+run-name: "Compruebo la identidad OIDC de staging"
 
 on:
   workflow_dispatch:
