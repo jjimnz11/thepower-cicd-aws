@@ -1,7 +1,7 @@
 [project]
 name = "thepower-cicd"
 version = "1.0.0"
-description = "S18 · API de soporte con CI/CD y monitorización (demo de clase)"
+description = "S18 · API de soporte con CI/CD y monitorización (práctica de CI/CD)"
 requires-python = ">=3.12,<3.13"
 # Versiones exactas: el lock (uv.lock) añade además los hashes de cada paquete.
 dependencies = ["fastapi==0.143.3", "httpx==0.28.1", "pydantic==2.14.1", "uvicorn==0.54.0"]
