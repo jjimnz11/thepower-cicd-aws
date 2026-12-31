@@ -2,7 +2,7 @@
 # por su digest. No se reconstruye nada: lo que se probó es lo que se despliega.
 # Un rollback es este mismo workflow con el digest de la versión anterior.
 name: Desplegar · staging
-run-name: "staging ← ${{ inputs.digest }} · ${{ inputs.motivo }}"
+run-name: "Mi staging ← ${{ inputs.digest }} · ${{ inputs.motivo }}"
 
 on:
   workflow_dispatch:
