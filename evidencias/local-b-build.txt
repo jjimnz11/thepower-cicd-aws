@@ -1,0 +1,41 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 1.05kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 155B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 17.52kB done
+#4 DONE 0.0s
+
+#5 [1/5] FROM docker.io/library/python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df
+#5 resolve docker.io/library/python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df done
+#5 DONE 0.0s
+
+#6 [2/5] WORKDIR /app
+#6 CACHED
+
+#7 [3/5] COPY requirements.lock .
+#7 CACHED
+
+#8 [4/5] RUN pip install --no-cache-dir --require-hashes -r requirements.lock     && groupadd --gid 10001 api && useradd --uid 10001 --gid api --no-create-home api
+#8 CACHED
+
+#9 [5/5] COPY --chown=10001:10001 app.py .
+#9 DONE 0.0s
+
+#10 exporting to image
+#10 exporting layers 0.0s done
+#10 exporting manifest sha256:46c0acff943ea5dddc3e6ffed881afa515bb53220855184e8b3db83b3de9e60e done
+#10 exporting config sha256:541a11727eb430e1fd1dafa2cd5d694c50e13383d59c18fd0a7e7b86aac2e80a done
+#10 naming to docker.io/library/s18-entrega:version-b done
+#10 DONE 0.0s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/w1towyv9wet5ppk236v058bg9

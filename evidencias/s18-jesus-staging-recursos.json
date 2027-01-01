@@ -1,0 +1,244 @@
+{
+    "StackResources": [
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "AlarmaErrores",
+            "PhysicalResourceId": "s18-jesus-errores-5xx",
+            "ResourceType": "AWS::CloudWatch::Alarm",
+            "Timestamp": "2026-12-31T12:20:16.480000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Asociacion",
+            "PhysicalResourceId": "rtbassoc-06396872d02074d39",
+            "ResourceType": "AWS::EC2::SubnetRouteTableAssociation",
+            "Timestamp": "2026-12-31T12:20:33.432000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Cluster",
+            "PhysicalResourceId": "s18-jesus",
+            "ResourceType": "AWS::ECS::Cluster",
+            "Timestamp": "2026-12-31T12:20:18.804000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Conexion",
+            "PhysicalResourceId": "IGW|vpc-0974925a7b10bd6a5",
+            "ResourceType": "AWS::EC2::VPCGatewayAttachment",
+            "Timestamp": "2026-12-31T12:20:29.876000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "ExecutionRole",
+            "PhysicalResourceId": "s18-jesus-staging-ExecutionRole-RyLf6N6kGYAs",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2026-12-31T12:20:41.949000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Firewall",
+            "PhysicalResourceId": "sg-069f014a0bb088a0c",
+            "ResourceType": "AWS::EC2::SecurityGroup",
+            "Timestamp": "2026-12-31T12:20:36.917000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Gateway",
+            "PhysicalResourceId": "igw-011ee1b92cc7b1613",
+            "ResourceType": "AWS::EC2::InternetGateway",
+            "Timestamp": "2026-12-31T12:20:30.214000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Logs",
+            "PhysicalResourceId": "/thepower/s18-jesus",
+            "ResourceType": "AWS::Logs::LogGroup",
+            "Timestamp": "2026-12-31T12:20:23.335000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "MetricaDuracion",
+            "PhysicalResourceId": "MetricaDuracion-lDNGBBSNFI6Z",
+            "ResourceType": "AWS::Logs::MetricFilter",
+            "Timestamp": "2026-12-31T12:20:25.919000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "MetricaErrores",
+            "PhysicalResourceId": "MetricaErrores-c25uZNazZ0cD",
+            "ResourceType": "AWS::Logs::MetricFilter",
+            "Timestamp": "2026-12-31T12:20:26.062000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "MetricaPeticiones",
+            "PhysicalResourceId": "MetricaPeticiones-sXpvBt59EVfz",
+            "ResourceType": "AWS::Logs::MetricFilter",
+            "Timestamp": "2026-12-31T12:20:25.748000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Panel",
+            "PhysicalResourceId": "s18-jesus",
+            "ResourceType": "AWS::CloudWatch::Dashboard",
+            "Timestamp": "2026-12-31T12:20:17.928000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "RolDesplegar",
+            "PhysicalResourceId": "s18-jesus-staging-RolDesplegar-mS7YCIrryOpA",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2026-12-31T12:22:08.524000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "RutaInternet",
+            "PhysicalResourceId": "rtb-0d7e861fbf4ef0159|0.0.0.0/0",
+            "ResourceType": "AWS::EC2::Route",
+            "Timestamp": "2026-12-31T12:20:40.898000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Servicio",
+            "PhysicalResourceId": "arn:aws:ecs:eu-north-1:493013782374:service/s18-jesus/s18-jesus",
+            "ResourceType": "AWS::ECS::Service",
+            "Timestamp": "2026-12-31T12:21:49.950000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Subred",
+            "PhysicalResourceId": "subnet-03c9705ee8a967090",
+            "ResourceType": "AWS::EC2::Subnet",
+            "Timestamp": "2026-12-31T12:20:31.166000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "TablaRutas",
+            "PhysicalResourceId": "rtb-0d7e861fbf4ef0159",
+            "ResourceType": "AWS::EC2::RouteTable",
+            "Timestamp": "2026-12-31T12:20:38.723000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Tarea",
+            "PhysicalResourceId": "arn:aws:ecs:eu-north-1:493013782374:task-definition/s18-jesus:1",
+            "ResourceType": "AWS::ECS::TaskDefinition",
+            "Timestamp": "2026-12-31T12:20:45.822000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "TaskRole",
+            "PhysicalResourceId": "s18-jesus-staging-TaskRole-2Ok3OXpGVv0u",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2026-12-31T12:20:31.423000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-staging",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+            "LogicalResourceId": "Vpc",
+            "PhysicalResourceId": "vpc-0974925a7b10bd6a5",
+            "ResourceType": "AWS::EC2::VPC",
+            "Timestamp": "2026-12-31T12:20:26.790000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        }
+    ]
+}

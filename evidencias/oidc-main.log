@@ -1,0 +1,63 @@
+Leer sub y aud	Set up job	﻿2026-12-31T12:24:16.1043706Z Current runner version: '2.338.2'
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1068784Z ##[group]Runner Image Provisioner
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1069910Z Hosted Compute Agent
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1070571Z Version: 20261111.635
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1071233Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1072037Z Build Date: 2026-11-11T01:49:01Z
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1072788Z Worker ID: {c2151f5f-8c69-40da-95e6-c760e6352e8d}
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1073498Z Region: westus2
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1074024Z Cloud: Azure
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1074626Z ##[endgroup]
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1076122Z ##[group]Operating System
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1077209Z Ubuntu
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1077816Z 24.04.5
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1078356Z LTS
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1078941Z ##[endgroup]
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1079537Z ##[group]Runner Image
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1080165Z Image: ubuntu-24.04
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1080750Z Version: 20261129.29.1
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1081810Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1083664Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1084692Z ##[endgroup]
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1085721Z ##[group]GITHUB_TOKEN Permissions
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1088111Z Metadata: read
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1088770Z ##[endgroup]
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1090813Z Secret source: Actions
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1091898Z Cache mode: write
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1092583Z Prepare workflow directory
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1487924Z Prepare all required actions
+Leer sub y aud	Set up job	2026-12-31T12:24:16.1557706Z Getting action download info
+Leer sub y aud	Set up job	2026-12-31T12:24:16.5575351Z Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+Leer sub y aud	Set up job	2026-12-31T12:24:16.9143896Z Complete job name: Leer sub y aud
+Leer sub y aud	Mostrar los claims del token	﻿2026-12-31T12:24:17.0074019Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.0075129Z with:
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.0079082Z   script: // Pedimos el token con la misma audiencia que usa la acción oficial de AWS.
+Leer sub y aud	Mostrar los claims del token	const token = await core.getIDToken('sts.amazonaws.com');
+Leer sub y aud	Mostrar los claims del token	core.setSecret(token);
+Leer sub y aud	Mostrar los claims del token	const claims = JSON.parse(Buffer.from(token.split('.')[1], 'base64url').toString());
+Leer sub y aud	Mostrar los claims del token	const campos = ['sub', 'aud', 'iss', 'repository', 'repository_id',
+Leer sub y aud	Mostrar los claims del token	  'repository_owner_id', 'environment', 'ref', 'event_name'];
+Leer sub y aud	Mostrar los claims del token	for (const campo of campos) core.info(`${campo}: ${claims[campo]}`);
+Leer sub y aud	Mostrar los claims del token	await core.summary
+Leer sub y aud	Mostrar los claims del token	  .addHeading('Claims del token OIDC', 3)
+Leer sub y aud	Mostrar los claims del token	  .addTable([['Claim', 'Valor'], ...campos.map((c) => [c, String(claims[c])])])
+Leer sub y aud	Mostrar los claims del token	  .addRaw('La confianza del rol de despliegue debe exigir exactamente este «sub» y «aud».')
+Leer sub y aud	Mostrar los claims del token	  .write();
+Leer sub y aud	Mostrar los claims del token	
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.0086147Z   github-token: ***
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.0086728Z   debug: false
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.0087182Z   user-agent: actions/github-script
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.0087763Z   result-encoding: json
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.0088213Z   retries: 0
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.0088687Z   retry-exempt-status-codes: 400,401,403,404,422
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.0089560Z ##[endgroup]
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.5424445Z sub: repo:jjimnz11@236198853/thepower-cicd-aws@1518560441:environment:staging
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.5425673Z aud: sts.amazonaws.com
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.5426591Z iss: https://token.actions.githubusercontent.com
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.5427450Z repository: jjimnz11/thepower-cicd-aws
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.5428175Z repository_id: 1518560441
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.5428798Z repository_owner_id: 236198853
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.5429591Z environment: staging
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.5430258Z ref: refs/heads/main
+Leer sub y aud	Mostrar los claims del token	2026-12-31T12:24:17.5430953Z event_name: workflow_dispatch
+Leer sub y aud	Complete job	﻿2026-12-31T12:24:17.5674426Z Cleaning up orphan processes

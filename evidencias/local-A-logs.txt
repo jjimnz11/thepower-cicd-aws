@@ -1,0 +1,6 @@
+{"ts": "2026-12-30T19:53:41.696+00:00", "nivel": "INFO", "evento": "peticion", "request_id": "b05e40be-d3d1-4427-bd35-dc394c4739f7", "version": "s18-validacion-local", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 6.3, "modo": "demo"}
+{"ts": "2026-12-30T19:53:41.706+00:00", "nivel": "INFO", "evento": "peticion", "request_id": "6fc18a63-73d5-4e22-b38b-ebb9a3603fc9", "version": "s18-validacion-local", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 5.4, "modo": "demo", "proveedor_ms": 0.2, "categoria": "consulta", "prioridad": "baja"}
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)

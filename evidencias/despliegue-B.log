@@ -1,0 +1,509 @@
+Desplegar por digest y comprobar	Set up job	﻿2026-12-31T12:29:08.2211736Z Current runner version: '2.338.2'
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2248118Z ##[group]Runner Image Provisioner
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2249602Z Hosted Compute Agent
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2250836Z Version: 20261111.635
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2251948Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2253251Z Build Date: 2026-11-11T01:49:01Z
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2254453Z Worker ID: {3c4a2c05-9240-4073-b8f7-517dd82279d3}
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2255694Z Region: eastus
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2256646Z Cloud: Azure
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2257585Z ##[endgroup]
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2260131Z ##[group]Operating System
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2261223Z Ubuntu
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2262061Z 24.04.5
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2263045Z LTS
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2263911Z ##[endgroup]
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2264984Z ##[group]Runner Image
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2265948Z Image: ubuntu-24.04
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2266912Z Version: 20261129.29.1
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2268803Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2272030Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2273695Z ##[endgroup]
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2275892Z ##[group]GITHUB_TOKEN Permissions
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2278664Z Contents: read
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2279936Z Metadata: read
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2280853Z ##[endgroup]
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2283987Z Secret source: Actions
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2285657Z Cache mode: write
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.2286849Z Prepare workflow directory
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.3080680Z Prepare all required actions
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.3187459Z Getting action download info
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.5887236Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.7630909Z Download action repository 'aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd' (SHA:e1253824e5c10ff9df46874f81ed3ec929e19cfd)
+Desplegar por digest y comprobar	Set up job	2026-12-31T12:29:08.9945089Z Complete job name: Desplegar por digest y comprobar
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	﻿2026-12-31T12:29:09.0748558Z ##[group]Run # Un workflow_dispatch puede lanzarse desde cualquier rama, con el YAML de esa
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0751206Z ^[[36;1m# Un workflow_dispatch puede lanzarse desde cualquier rama, con el YAML de esa^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0753216Z ^[[36;1m# rama. Esta comprobación es una ayuda; la barrera real es la regla del entorno^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0754853Z ^[[36;1m# «staging» y la confianza del rol de AWS.^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0756130Z ^[[36;1mif [[ "$GITHUB_REF" != "refs/heads/main" ]]; then^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0757783Z ^[[36;1m  echo "::error::Solo se despliega desde main; esta ejecución viene de $GITHUB_REF."^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0759584Z ^[[36;1m  exit 1^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0760439Z ^[[36;1mfi^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0761336Z ^[[36;1mif [[ ! "$DIGEST" =~ ^sha256:[0-9a-f]{64}$ ]]; then^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0763034Z ^[[36;1m  echo "::error::El digest debe tener la forma sha256: seguido de 64 caracteres hexadecimales."^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0764640Z ^[[36;1m  exit 1^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0765394Z ^[[36;1mfi^[[0m
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0812354Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0813343Z env:
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0814041Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0814849Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0815319Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0815811Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0816291Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0816738Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0817229Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Comprobar la rama y el formato del digest	2026-12-31T12:29:09.0817775Z ##[endgroup]
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	﻿2026-12-31T12:29:09.1159879Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1160731Z with:
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1161177Z   persist-credentials: false
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1161726Z   repository: jjimnz11/thepower-cicd-aws
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1165446Z   token: ***
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1166138Z   ssh-strict: true
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1166588Z   ssh-user: git
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1167012Z   clean: true
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1167456Z   sparse-checkout-cone-mode: true
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1167990Z   fetch-depth: 1
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1168550Z   fetch-tags: false
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1169016Z   show-progress: true
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1169756Z   lfs: false
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1170189Z   submodules: false
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1170635Z   set-safe-directory: true
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1171138Z   allow-unsafe-pr-checkout: false
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1171645Z env:
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1172279Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1173069Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1173570Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1174044Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1174509Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1174954Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1175423Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.1175971Z ##[endgroup]
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4586523Z Syncing repository: jjimnz11/thepower-cicd-aws
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4589351Z ##[group]Getting Git version info
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4590465Z Working directory is '/home/runner/work/thepower-cicd-aws/thepower-cicd-aws'
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4591634Z [command]/usr/bin/git version
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4720057Z git version 2.56.1
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4745189Z ##[endgroup]
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4762556Z Temporarily overriding HOME='/home/runner/work/_temp/426366e3-da3b-4002-8b4e-6d717cc3bbd7' before making global git config changes
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4764435Z Adding repository directory to the temporary git global config as a safe directory
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4766450Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4819581Z Deleting the contents of '/home/runner/work/thepower-cicd-aws/thepower-cicd-aws'
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4823191Z ##[group]Determining repository object format
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4825308Z ##[endgroup]
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4826300Z ##[group]Initializing the repository
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4831252Z [command]/usr/bin/git init /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4967893Z hint: Using 'master' as the name for the initial branch. This default branch name
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4969907Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4971377Z hint: to use in all of your new repositories, which will suppress this warning,
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4972544Z hint: call:
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4973062Z hint:
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4973712Z hint: 	git config --global init.defaultBranch <name>
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4974457Z hint:
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4975204Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4976289Z hint: 'development'. The just-created branch can be renamed via this command:
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4977167Z hint:
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4977688Z hint: 	git branch -m <name>
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4978294Z hint:
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4979296Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.4984213Z Initialized empty Git repository in /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5135054Z [command]/usr/bin/git remote add origin https://github.com/jjimnz11/thepower-cicd-aws
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5137533Z ##[endgroup]
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5138326Z ##[group]Disabling automatic garbage collection
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5139030Z [command]/usr/bin/git config --local gc.auto 0
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5161579Z ##[endgroup]
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5162351Z ##[group]Setting up auth
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5162905Z Removing SSH command configuration
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5164773Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5201977Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5686415Z Removing HTTP extra header
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5692956Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.5743832Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6020059Z Removing includeIf entries pointing to credentials config files
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6025559Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6074473Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6332495Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-a103177a-d034-425c-a297-2d5c2f4309c3.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6388042Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path /home/runner/work/_temp/git-credentials-a103177a-d034-425c-a297-2d5c2f4309c3.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6434716Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-a103177a-d034-425c-a297-2d5c2f4309c3.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6481212Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-a103177a-d034-425c-a297-2d5c2f4309c3.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6624041Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-a103177a-d034-425c-a297-2d5c2f4309c3.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6629537Z ##[endgroup]
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6630697Z ##[group]Fetching the repository
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.6632597Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +38062060c8aa113020fd0adb1eed7ac335a0b3ac:refs/remotes/origin/main
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8648158Z From https://github.com/jjimnz11/thepower-cicd-aws
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8652974Z  * [new ref]         38062060c8aa113020fd0adb1eed7ac335a0b3ac -> origin/main
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8663156Z [command]/usr/bin/git branch --list --remote origin/main
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8718098Z   origin/main
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8730984Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8771830Z 38062060c8aa113020fd0adb1eed7ac335a0b3ac
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8777633Z ##[endgroup]
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8779451Z ##[group]Determining the checkout info
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8781222Z ##[endgroup]
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8784174Z [command]/usr/bin/git sparse-checkout disable
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8865374Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8911591Z ##[group]Checking out the ref
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.8915631Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9022855Z Switched to a new branch 'main'
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9046210Z branch 'main' set up to track 'origin/main'.
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9054266Z ##[endgroup]
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9118607Z [command]/usr/bin/git log -1 --format=%H
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9161370Z 38062060c8aa113020fd0adb1eed7ac335a0b3ac
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9173363Z ##[group]Removing auth
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9175097Z Removing SSH command configuration
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9177531Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9227234Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9489388Z Removing HTTP extra header
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9491827Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9548113Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9808073Z Removing includeIf entries pointing to credentials config files
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9811880Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9866025Z includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9870789Z includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9873336Z includeif.gitdir:/github/workspace/.git.path
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9875306Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9880458Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9919622Z /home/runner/work/_temp/git-credentials-a103177a-d034-425c-a297-2d5c2f4309c3.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9935029Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-a103177a\-d034\-425c\-a297\-2d5c2f4309c3\.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:09.9990298Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0028408Z /home/runner/work/_temp/git-credentials-a103177a-d034-425c-a297-2d5c2f4309c3.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0040460Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-a103177a\-d034\-425c\-a297\-2d5c2f4309c3\.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0089429Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0128172Z /github/runner_temp/git-credentials-a103177a-d034-425c-a297-2d5c2f4309c3.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0140081Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-a103177a\-d034\-425c\-a297\-2d5c2f4309c3\.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0190926Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0229725Z /github/runner_temp/git-credentials-a103177a-d034-425c-a297-2d5c2f4309c3.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0247877Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-a103177a\-d034\-425c\-a297\-2d5c2f4309c3\.config
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0300322Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0555569Z Removing credentials config '/home/runner/work/_temp/git-credentials-a103177a-d034-425c-a297-2d5c2f4309c3.config'
+Desplegar por digest y comprobar	Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:29:10.0565256Z ##[endgroup]
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	﻿2026-12-31T12:29:10.0976495Z ##[group]Run aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0978358Z with:
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0979921Z   role-to-assume: arn:aws:iam::493013782374:role/s18-jesus-staging-RolDesplegar-mS7YCIrryOpA
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0981713Z   aws-region: eu-north-1
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0982699Z   role-session-name: desplegar-52964736631
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0983841Z   mask-aws-account-id: true
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0984825Z   audience: sts.amazonaws.com
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0985793Z env:
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0987069Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0988701Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0989666Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0990567Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0991471Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0992607Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0993532Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.0994586Z ##[endgroup]
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.3305936Z Assuming role with OIDC
+Desplegar por digest y comprobar	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:29:10.7282360Z Authenticated as assumedRoleId AROAXFSPJJ5TAVGICLXG3:desplegar-52964736631
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	﻿2026-12-31T12:29:11.1037097Z ##[group]Run ETIQUETAS="$(aws ecr describe-images --repository-name "$REPOSITORIO" \
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1037857Z ^[[36;1mETIQUETAS="$(aws ecr describe-images --repository-name "$REPOSITORIO" \^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1038388Z ^[[36;1m  --image-ids "imageDigest=$DIGEST" \^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1038830Z ^[[36;1m  --query 'imageDetails[0].imageTags' --output json)"^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1039781Z ^[[36;1m# «Publicar · main» etiqueta cada imagen con el commit de 40 caracteres.^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1040439Z ^[[36;1mCOMMIT="$(jq -r 'map(select(test("^[0-9a-f]{40}$"))) | first // empty' <<<"$ETIQUETAS")"^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1040952Z ^[[36;1mif [[ -z "$COMMIT" ]]; then^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1041507Z ^[[36;1m  echo "::error::Ese digest no tiene etiqueta de commit: no lo publicó «Publicar · main»."^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1042029Z ^[[36;1m  exit 1^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1042288Z ^[[36;1mfi^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1042677Z ^[[36;1mCUENTA="$(aws sts get-caller-identity --query Account --output text)"^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1043228Z ^[[36;1mecho "commit=$COMMIT" >> "$GITHUB_OUTPUT"^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1043806Z ^[[36;1mecho "uri=$CUENTA.dkr.ecr.$AWS_REGION.amazonaws.com/$REPOSITORIO@$DIGEST" >> "$GITHUB_OUTPUT"^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1044392Z ^[[36;1mecho "El digest corresponde al commit $COMMIT"^[[0m
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1088659Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1089305Z env:
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1089739Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1090230Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1090534Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1090847Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1091167Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1091452Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1091756Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1092105Z   AWS_DEFAULT_REGION: eu-north-1
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1092761Z   AWS_ACCESS_KEY_ID: ***
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1093198Z   AWS_SECRET_ACCESS_KEY: ***
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1098191Z   AWS_SESSION_TOKEN: ***
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:11.1098485Z ##[endgroup]
+Desplegar por digest y comprobar	Comprobar que el digest existe en ECR y viene de un commit publicado	2026-12-31T12:29:13.8118662Z El digest corresponde al commit 38062060c8aa113020fd0adb1eed7ac335a0b3ac
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	﻿2026-12-31T12:29:13.8175994Z ##[group]Run DEFINICION="$(aws ecs describe-services --cluster "$CLUSTER" --services "$SERVICIO" \
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8176731Z ^[[36;1mDEFINICION="$(aws ecs describe-services --cluster "$CLUSTER" --services "$SERVICIO" \^[[0m
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8177282Z ^[[36;1m  --query 'services[0].taskDefinition' --output text)"^[[0m
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8177779Z ^[[36;1mIMAGEN="$(aws ecs describe-task-definition --task-definition "$DEFINICION" \^[[0m
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8178355Z ^[[36;1m  --query 'taskDefinition.containerDefinitions[0].image' --output text)"^[[0m
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8178837Z ^[[36;1mecho "definicion=$DEFINICION" >> "$GITHUB_OUTPUT"^[[0m
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8179505Z ^[[36;1mecho "digest=${IMAGEN##*@}" >> "$GITHUB_OUTPUT"^[[0m
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8179919Z ^[[36;1mecho "Antes del cambio: $DEFINICION con ${IMAGEN##*@}"^[[0m
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8226884Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8227271Z env:
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8227640Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8228139Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8228393Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8228666Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8228913Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8229385Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8229652Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8229955Z   AWS_DEFAULT_REGION: eu-north-1
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8230581Z   AWS_ACCESS_KEY_ID: ***
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8230941Z   AWS_SECRET_ACCESS_KEY: ***
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8236193Z   AWS_SESSION_TOKEN: ***
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:13.8236447Z ##[endgroup]
+Desplegar por digest y comprobar	Anotar qué hay desplegado ahora	2026-12-31T12:29:15.9598873Z Antes del cambio: arn:aws:ecs:eu-north-1:***:task-definition/s18-jesus:2 con sha256:b61ee1bd07137a0bd8ebc5bfce056a70c24b11de10bfee5900bf21b307d98b25
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	﻿2026-12-31T12:29:15.9636695Z ##[group]Run aws ecs describe-task-definition --task-definition "$DEFINICION_ANTERIOR" \
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9637400Z ^[[36;1maws ecs describe-task-definition --task-definition "$DEFINICION_ANTERIOR" \^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9637936Z ^[[36;1m  --query 'taskDefinition' --output json > anterior.json^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9638448Z ^[[36;1m# Misma configuración; solo cambia la imagen. Se quitan los campos de solo^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9638973Z ^[[36;1m# lectura que AWS añade al describir una definición.^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9639667Z ^[[36;1mjq --arg imagen "$IMAGEN" '^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9640006Z ^[[36;1m  .containerDefinitions[0].image = $imagen^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9640465Z ^[[36;1m  | del(.taskDefinitionArn, .revision, .status, .requiresAttributes,^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9640987Z ^[[36;1m        .compatibilities, .registeredAt, .registeredBy, .deregisteredAt)^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9641414Z ^[[36;1m' anterior.json > nueva.json^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9641893Z ^[[36;1mDEFINICION="$(aws ecs register-task-definition --cli-input-json file://nueva.json \^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9642511Z ^[[36;1m  --query 'taskDefinition.taskDefinitionArn' --output text)"^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9642971Z ^[[36;1mecho "definicion=$DEFINICION" >> "$GITHUB_OUTPUT"^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9643331Z ^[[36;1mecho "Definición nueva: $DEFINICION"^[[0m
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9684936Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9685293Z env:
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9685640Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9686073Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9686304Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9686552Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9686784Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9687004Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9687239Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9687529Z   AWS_DEFAULT_REGION: eu-north-1
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9687870Z   AWS_ACCESS_KEY_ID: ***
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9688241Z   AWS_SECRET_ACCESS_KEY: ***
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9693200Z   AWS_SESSION_TOKEN: ***
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9693803Z   IMAGEN: ***.dkr.ecr.eu-north-1.amazonaws.com/s18-jesus@sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9694550Z   DEFINICION_ANTERIOR: arn:aws:ecs:eu-north-1:***:task-definition/s18-jesus:2
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:15.9694952Z ##[endgroup]
+Desplegar por digest y comprobar	Registrar una definición de tarea con la imagen por digest	2026-12-31T12:29:18.1790569Z Definición nueva: arn:aws:ecs:eu-north-1:***:task-definition/s18-jesus:3
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	﻿2026-12-31T12:29:18.1826587Z ##[group]Run aws ecs update-service --cluster "$CLUSTER" --service "$SERVICIO" \
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1827230Z ^[[36;1maws ecs update-service --cluster "$CLUSTER" --service "$SERVICIO" \^[[0m
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1827673Z ^[[36;1m  --task-definition "$DEFINICION" \^[[0m
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1828141Z ^[[36;1m  --query 'service.deployments[0].{despliegue:id,estado:rolloutState}' --output json^[[0m
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1828772Z ^[[36;1m# ECS arranca la tarea nueva, espera a que esté sana y después para la anterior.^[[0m
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1829705Z ^[[36;1maws ecs wait services-stable --cluster "$CLUSTER" --services "$SERVICIO"^[[0m
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1872005Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1872353Z env:
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1872694Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1873127Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1873356Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1873596Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1873876Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1874084Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1874526Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1874813Z   AWS_DEFAULT_REGION: eu-north-1
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1875201Z   AWS_ACCESS_KEY_ID: ***
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1875547Z   AWS_SECRET_ACCESS_KEY: ***
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1880650Z   AWS_SESSION_TOKEN: ***
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1881022Z   DEFINICION: arn:aws:ecs:eu-north-1:***:task-definition/s18-jesus:3
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:18.1881393Z ##[endgroup]
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:19.5057605Z {
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:19.5058402Z     "despliegue": "ecs-svc/7356104394808870071",
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:19.5058889Z     "estado": "IN_PROGRESS"
+Desplegar por digest y comprobar	Actualizar el servicio y esperar	2026-12-31T12:29:19.5059502Z }
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	﻿2026-12-31T12:31:24.2337753Z ##[group]Run # shellcheck disable=SC2016  # las comillas invertidas son de la consulta, no de Bash
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2338983Z ^[[36;1m# shellcheck disable=SC2016  # las comillas invertidas son de la consulta, no de Bash^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2340308Z ^[[36;1m# Un servicio «estable» también lo está si ECS deshizo el cambio porque la tarea^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2341259Z ^[[36;1m# nueva no arrancaba (circuit breaker). Por eso leemos qué ejecuta.^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2342165Z ^[[36;1m# El waiter puede terminar antes de que rolloutState pase a COMPLETED.^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2342864Z ^[[36;1mfor intento in {1..60}; do^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2343622Z ^[[36;1m  PRINCIPAL="$(aws ecs describe-services --cluster "$CLUSTER" --services "$SERVICIO" \^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2344950Z ^[[36;1m    --query 'services[0].deployments[?status==`PRIMARY`] | [0].{definicion:taskDefinition,estado:rolloutState}' --output json)"^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2346411Z ^[[36;1m  if [[ "$(jq -r .definicion <<<"$PRINCIPAL")" != "$DEFINICION" || "$(jq -r .estado <<<"$PRINCIPAL")" == FAILED ]]; then^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2347508Z ^[[36;1m    echo "::error::ECS rechazó la revisión o recuperó la anterior."^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2348175Z ^[[36;1m    exit 1^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2348524Z ^[[36;1m  fi^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2348989Z ^[[36;1m  [[ "$(jq -r .estado <<<"$PRINCIPAL")" == COMPLETED ]] && break^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2349720Z ^[[36;1m  if [[ "$intento" == 60 ]]; then^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2350324Z ^[[36;1m    echo "::error::ECS sigue desplegando después del tiempo de espera."^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2350972Z ^[[36;1m    exit 1^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2351298Z ^[[36;1m  fi^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2351612Z ^[[36;1m  sleep 5^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2351970Z ^[[36;1mdone^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2352531Z ^[[36;1mTAREAS="$(aws ecs list-tasks --cluster "$CLUSTER" --service-name "$SERVICIO" \^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2353182Z ^[[36;1m  --desired-status RUNNING --query 'taskArns' --output text)"^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2353752Z ^[[36;1m# shellcheck disable=SC2086  # la lista de tareas se separa por espacios a propósito^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2354390Z ^[[36;1maws ecs describe-tasks --cluster "$CLUSTER" --tasks $TAREAS --output json > tareas.json^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2354896Z ^[[36;1mjq --arg definicion "$DEFINICION" \^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2355378Z ^[[36;1m  '[.tasks[] | select(.taskDefinitionArn == $definicion)] | first' tareas.json > tarea.json^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2355977Z ^[[36;1mEN_MARCHA="$(jq -r '.containers[0].imageDigest // empty' tarea.json)"^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2356412Z ^[[36;1mif [[ "$EN_MARCHA" != "$DIGEST" ]]; then^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2356839Z ^[[36;1m  echo "::error::La tarea ejecuta ${EN_MARCHA:-nada} y se pidió $DIGEST."^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2357236Z ^[[36;1m  exit 1^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2357448Z ^[[36;1mfi^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2357916Z ^[[36;1mINTERFAZ="$(jq -r '[.attachments[].details[] | select(.name == "networkInterfaceId") | .value] | first' tarea.json)"^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2358618Z ^[[36;1mIP="$(aws ec2 describe-network-interfaces --network-interface-ids "$INTERFAZ" \^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2359470Z ^[[36;1m  --query 'NetworkInterfaces[0].Association.PublicIp' --output text)"^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2360037Z ^[[36;1m[[ "$IP" =~ ^[0-9]+(\.[0-9]+){3}$ ]] || { echo "::error::La tarea no tiene IP pública"; exit 1; }^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2360481Z ^[[36;1mecho "ip=$IP" >> "$GITHUB_OUTPUT"^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2361108Z ^[[36;1mecho "La tarea en marcha ejecuta el digest pedido."^[[0m
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2406124Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2406735Z env:
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2407352Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2407962Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2408270Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2408518Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2408752Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2408968Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2409501Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2410224Z   AWS_DEFAULT_REGION: eu-north-1
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2410840Z   AWS_ACCESS_KEY_ID: ***
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2411208Z   AWS_SECRET_ACCESS_KEY: ***
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2416111Z   AWS_SESSION_TOKEN: ***
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2416499Z   DEFINICION: arn:aws:ecs:eu-north-1:***:task-definition/s18-jesus:3
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:24.2416880Z ##[endgroup]
+Desplegar por digest y comprobar	Comprobar qué quedó desplegado de verdad	2026-12-31T12:31:59.2174422Z La tarea en marcha ejecuta el digest pedido.
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	﻿2026-12-31T12:31:59.2218088Z ##[group]Run # shellcheck disable=SC2016  # las comillas invertidas son de la consulta, no de Bash
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2218926Z ^[[36;1m# shellcheck disable=SC2016  # las comillas invertidas son de la consulta, no de Bash^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2219860Z ^[[36;1m# Retira reglas de pruebas anteriores que hubieran quedado sin cerrar.^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2220370Z ^[[36;1mVIEJAS="$(aws ec2 describe-security-group-rules \^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2220801Z ^[[36;1m  --filters "Name=group-id,Values=$GRUPO_SEGURIDAD" \^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2221378Z ^[[36;1m  --query 'SecurityGroupRules[?Description==`smoke-github-actions`].SecurityGroupRuleId' \^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2221890Z ^[[36;1m  --output text)"^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2222228Z ^[[36;1mif [[ -n "$VIEJAS" && "$VIEJAS" != "None" ]]; then^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2222576Z ^[[36;1m  # shellcheck disable=SC2086^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2223013Z ^[[36;1m  aws ec2 revoke-security-group-ingress --group-id "$GRUPO_SEGURIDAD" \^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2223585Z ^[[36;1m    --security-group-rule-ids $VIEJAS --query 'Return' --output text^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2224026Z ^[[36;1mfi^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2224435Z ^[[36;1mMI_IP="$(curl -4fsS --connect-timeout 5 --max-time 10 https://checkip.amazonaws.com)"^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2225084Z ^[[36;1m[[ "$MI_IP" =~ ^[0-9]+(\.[0-9]+){3}$ ]] || { echo "::error::No se pudo leer la IP del runner"; exit 1; }^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2225730Z ^[[36;1mREGLA="$(aws ec2 authorize-security-group-ingress --group-id "$GRUPO_SEGURIDAD" \^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2226550Z ^[[36;1m  --ip-permissions "IpProtocol=tcp,FromPort=8000,ToPort=8000,IpRanges=[{CidrIp=$MI_IP/32,Description=smoke-github-actions}]" \^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2227324Z ^[[36;1m  --query 'SecurityGroupRules[0].SecurityGroupRuleId' --output text)"^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2227797Z ^[[36;1mecho "id=$REGLA" >> "$GITHUB_OUTPUT"^[[0m
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2269618Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2269986Z env:
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2270333Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2270772Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2271001Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2271264Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2271490Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2271706Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2271939Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2272232Z   AWS_DEFAULT_REGION: eu-north-1
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2272613Z   AWS_ACCESS_KEY_ID: ***
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2272960Z   AWS_SECRET_ACCESS_KEY: ***
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2278014Z   AWS_SESSION_TOKEN: ***
+Desplegar por digest y comprobar	Abrir el puerto solo para este runner	2026-12-31T12:31:59.2278254Z ##[endgroup]
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	﻿2026-12-31T12:32:02.0032197Z ##[group]Run # Un job en verde no basta: la API tiene que responder y con la versión esperada.
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0032843Z ^[[36;1m# Un job en verde no basta: la API tiene que responder y con la versión esperada.^[[0m
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0033541Z ^[[36;1mbash scripts/smoke.sh "http://$IP:8000" "$COMMIT"^[[0m
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0074687Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0075045Z env:
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0075393Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0075828Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0076062Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0076312Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0076535Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0076747Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0076977Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0077264Z   AWS_DEFAULT_REGION: eu-north-1
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0077615Z   AWS_ACCESS_KEY_ID: ***
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0077978Z   AWS_SECRET_ACCESS_KEY: ***
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0083128Z   AWS_SESSION_TOKEN: ***
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0083376Z   IP: 16.171.137.203
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0083630Z   COMMIT: 38062060c8aa113020fd0adb1eed7ac335a0b3ac
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:02.0083944Z ##[endgroup]
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:03.2597628Z GET /health -> {"estado":"ok","version":"38062060c8aa113020fd0adb1eed7ac335a0b3ac","modo":"demo"}
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:03.4940341Z POST /clasificar -> {"modo":"demo","modelo":"reglas-demo","version":"38062060c8aa113020fd0adb1eed7ac335a0b3ac","request_id":"18149fee-5124-465f-966f-25497f5f2396","resultado":{"categoria":"acceso","prioridad":"media","respuesta":"Respuesta simulada: revisa el caso y aporta un identificador ficticio."},"sla_horas":24}
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:03.7063229Z POST /clasificar con texto vacío -> 422
+Desplegar por digest y comprobar	Salud y petición funcional contra staging	2026-12-31T12:32:03.7096803Z SMOKE CORRECTO: versión 38062060c8aa113020fd0adb1eed7ac335a0b3ac, modo demo
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	﻿2026-12-31T12:32:03.7154005Z ##[group]Run bash scripts/consulta-baja.sh "http://$IP:8000" "$ESPERADO" > consulta-baja.txt
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7154693Z ^[[36;1mbash scripts/consulta-baja.sh "http://$IP:8000" "$ESPERADO" > consulta-baja.txt^[[0m
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7155158Z ^[[36;1mcat consulta-baja.txt^[[0m
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7155408Z ^[[36;1m{^[[0m
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7155665Z ^[[36;1m  echo "### Consulta de prioridad baja"^[[0m
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7155969Z ^[[36;1m  echo '~~~text'^[[0m
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7156221Z ^[[36;1m  cat consulta-baja.txt^[[0m
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7156477Z ^[[36;1m  echo '~~~'^[[0m
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7156720Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7197431Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7197781Z env:
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7198127Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7198564Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7198801Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7199051Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7199532Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7199752Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7199990Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7200303Z   AWS_DEFAULT_REGION: eu-north-1
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7200751Z   AWS_ACCESS_KEY_ID: ***
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7201233Z   AWS_SECRET_ACCESS_KEY: ***
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7206369Z   AWS_SESSION_TOKEN: ***
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7206789Z   IP: 16.171.137.203
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7207152Z   ESPERADO: 500
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.7207507Z ##[endgroup]
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.9506629Z HTTP 500
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.9507085Z {
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.9507455Z   "request_id": "c2c94488-1a57-473f-a739-3efefad32d86",
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.9507938Z   "version": null,
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.9508257Z   "prioridad": null,
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.9508594Z   "error": "error_interno"
+Desplegar por digest y comprobar	Probar la consulta de prioridad baja y guardar su request ID	2026-12-31T12:32:03.9508921Z }
+Desplegar por digest y comprobar	Cerrar el puerto	﻿2026-12-31T12:32:03.9572182Z ##[group]Run aws ec2 revoke-security-group-ingress --group-id "$GRUPO_SEGURIDAD" \
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9572838Z ^[[36;1maws ec2 revoke-security-group-ingress --group-id "$GRUPO_SEGURIDAD" \^[[0m
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9573389Z ^[[36;1m  --security-group-rule-ids "$REGLA" --query 'Return' --output text^[[0m
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9614486Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9614845Z env:
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9615361Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9615813Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9616046Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9616294Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9616520Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9616743Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9616978Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9617262Z   AWS_DEFAULT_REGION: eu-north-1
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9617653Z   AWS_ACCESS_KEY_ID: ***
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9618001Z   AWS_SECRET_ACCESS_KEY: ***
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9623190Z   AWS_SESSION_TOKEN: ***
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9623455Z   REGLA: sgr-06fb1c70bf349a690
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:03.9623710Z ##[endgroup]
+Desplegar por digest y comprobar	Cerrar el puerto	2026-12-31T12:32:05.3493585Z True
+Desplegar por digest y comprobar	Resumen	﻿2026-12-31T12:32:05.4609023Z ##[group]Run {
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4609615Z ^[[36;1m{^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4609887Z ^[[36;1m  echo "### Staging · $MOTIVO · $RESULTADO"^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4610201Z ^[[36;1m  echo ""^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4610470Z ^[[36;1m  echo "| | Antes | Después |"^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4610766Z ^[[36;1m  echo "|---|---|---|"^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4611125Z ^[[36;1m  echo "| Digest | \`${DIGEST_ANTERIOR:-sin leer}\` | \`$DIGEST\` |"^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4611708Z ^[[36;1m  echo "| Definición de tarea | \`${DEFINICION_ANTERIOR##*/}\` | \`${DEFINICION_NUEVA##*/}\` |"^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4612253Z ^[[36;1m  echo "| Commit | | \`${COMMIT:-sin comprobar}\` |"^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4612585Z ^[[36;1m  echo ""^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4613046Z ^[[36;1m  echo "**Para volver atrás:** lanza este workflow con el digest de la columna «Antes» y motivo «rollback»."^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4613593Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4654168Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4654562Z env:
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4654907Z   DIGEST: sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4655329Z   MOTIVO: despliegue
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4655570Z   AWS_REGION: eu-north-1
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4655805Z   REPOSITORIO: s18-jesus
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4656030Z   CLUSTER: s18-jesus
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4656237Z   SERVICIO: s18-jesus
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4656480Z   GRUPO_SEGURIDAD: sg-069f014a0bb088a0c
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4656761Z   AWS_DEFAULT_REGION: eu-north-1
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4657095Z   AWS_ACCESS_KEY_ID: ***
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4657468Z   AWS_SECRET_ACCESS_KEY: ***
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4662616Z   AWS_SESSION_TOKEN: ***
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4662937Z   COMMIT: 38062060c8aa113020fd0adb1eed7ac335a0b3ac
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4663401Z   DEFINICION_ANTERIOR: arn:aws:ecs:eu-north-1:***:task-definition/s18-jesus:2
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4663977Z   DIGEST_ANTERIOR: sha256:b61ee1bd07137a0bd8ebc5bfce056a70c24b11de10bfee5900bf21b307d98b25
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4664571Z   DEFINICION_NUEVA: arn:aws:ecs:eu-north-1:***:task-definition/s18-jesus:3
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4664947Z   RESULTADO: success
+Desplegar por digest y comprobar	Resumen	2026-12-31T12:32:05.4665172Z ##[endgroup]
+Desplegar por digest y comprobar	Post Obtener credenciales temporales de AWS (OIDC)	﻿2026-12-31T12:32:05.4876141Z Post job cleanup.
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	﻿2026-12-31T12:32:05.5710552Z Post job cleanup.
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.6681443Z [command]/usr/bin/git version
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.6743611Z git version 2.56.1
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.6794343Z Temporarily overriding HOME='/home/runner/work/_temp/588755b8-e40a-42f6-8d60-7115cd0bbd52' before making global git config changes
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.6796364Z Adding repository directory to the temporary git global config as a safe directory
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.6803740Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.6842042Z Removing SSH command configuration
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.6849330Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.6900866Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.7182752Z Removing HTTP extra header
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.7190021Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.7234526Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.7502251Z Removing includeIf entries pointing to credentials config files
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.7511309Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Desplegar por digest y comprobar	Post Descargar el código (solo para usar scripts/smoke.sh)	2026-12-31T12:32:05.7558629Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Desplegar por digest y comprobar	Complete job	﻿2026-12-31T12:32:05.8035807Z Cleaning up orphan processes

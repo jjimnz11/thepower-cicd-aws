@@ -1,0 +1,3 @@
+He comprobado el sub emitido para staging:
+repo:jjimnz11@236198853/thepower-cicd-aws@1518560441:environment:staging
+Audiencia: sts.amazonaws.com

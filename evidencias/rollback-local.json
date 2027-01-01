@@ -1,0 +1,73 @@
+[
+  {
+    "fase": "A",
+    "image_id": "sha256:be6037fde9dc8a43b6cd9a748b568a0a1af40497da90ba06e14d018e5932eeb8",
+    "health": {
+      "status": 200,
+      "body": {
+        "estado": "ok",
+        "version": "s18-validacion-local",
+        "modo": "demo"
+      }
+    },
+    "consulta_baja": {
+      "status": 200,
+      "body": {
+        "modo": "demo",
+        "modelo": "reglas-demo",
+        "version": "s18-validacion-local",
+        "request_id": "6fc18a63-73d5-4e22-b38b-ebb9a3603fc9",
+        "resultado": {
+          "categoria": "consulta",
+          "prioridad": "baja",
+          "respuesta": "Respuesta simulada: revisa el caso y aporta un identificador ficticio."
+        }
+      }
+    }
+  },
+  {
+    "fase": "B",
+    "image_id": "sha256:46c0acff943ea5dddc3e6ffed881afa515bb53220855184e8b3db83b3de9e60e",
+    "health": {
+      "status": 200,
+      "body": {
+        "estado": "ok",
+        "version": "s18-version-B",
+        "modo": "demo"
+      }
+    },
+    "consulta_baja": {
+      "status": 500,
+      "body": {
+        "error": "error_interno",
+        "request_id": "7379c2fb-0512-4327-b4ca-ea5040382e95"
+      }
+    }
+  },
+  {
+    "fase": "rollback-A",
+    "image_id": "sha256:be6037fde9dc8a43b6cd9a748b568a0a1af40497da90ba06e14d018e5932eeb8",
+    "health": {
+      "status": 200,
+      "body": {
+        "estado": "ok",
+        "version": "s18-validacion-local",
+        "modo": "demo"
+      }
+    },
+    "consulta_baja": {
+      "status": 200,
+      "body": {
+        "modo": "demo",
+        "modelo": "reglas-demo",
+        "version": "s18-validacion-local",
+        "request_id": "911c6869-94a7-44af-b6da-8ce32fdf85fe",
+        "resultado": {
+          "categoria": "consulta",
+          "prioridad": "baja",
+          "respuesta": "Respuesta simulada: revisa el caso y aporta un identificador ficticio."
+        }
+      }
+    }
+  }
+]

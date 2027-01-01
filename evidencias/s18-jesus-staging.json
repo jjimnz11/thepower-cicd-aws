@@ -1,0 +1,98 @@
+{
+  "Stacks": [
+    {
+      "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-staging/826fda80-0514-11f2-bc76-0efff0809f35",
+      "StackName": "s18-jesus-staging",
+      "ChangeSetId": "arn:aws:cloudformation:eu-north-1:493013782374:changeSet/awscli-cloudformation-package-deploy-1798719604/3e1e15c3-69b6-402a-b610-6c1932bfc233",
+      "Description": "S18 (2 de 2): entorno de staging. Servicio pequeno en ECS/Fargate con la imagen fijada por digest, logs en CloudWatch, panel de errores y latencia, alarma y rol OIDC que solo puede desplegar desde el environment staging de GitHub. Sin balanceador, NAT ni base de datos.",
+      "Parameters": [
+        {
+          "ParameterKey": "SecretArn",
+          "ParameterValue": "arn:aws:secretsmanager:eu-north-1:000000000000:secret:no-usado-en-modo-demo"
+        },
+        {
+          "ParameterKey": "AllowedCidr",
+          "ParameterValue": "[IPv4 local omitida]"
+        },
+        {
+          "ParameterKey": "Lab",
+          "ParameterValue": "s18-jesus"
+        },
+        {
+          "ParameterKey": "ImageUri",
+          "ParameterValue": "493013782374.dkr.ecr.eu-north-1.amazonaws.com/s18-jesus@sha256:b61ee1bd07137a0bd8ebc5bfce056a70c24b11de10bfee5900bf21b307d98b25"
+        },
+        {
+          "ParameterKey": "SubDesplegar",
+          "ParameterValue": "repo:jjimnz11@236198853/thepower-cicd-aws@1518560441:environment:staging"
+        },
+        {
+          "ParameterKey": "ApiMode",
+          "ParameterValue": "demo"
+        },
+        {
+          "ParameterKey": "ModelId",
+          "ParameterValue": "openai/gpt-6-luna"
+        }
+      ],
+      "CreationTime": "2026-12-31T12:20:04.915000+00:00",
+      "LastUpdatedTime": "2026-12-31T12:20:10.613000+00:00",
+      "RollbackConfiguration": {},
+      "StackStatus": "CREATE_COMPLETE",
+      "DisableRollback": false,
+      "DeploymentConfig": {
+        "Mode": "STANDARD",
+        "DisableRollback": false
+      },
+      "NotificationARNs": [],
+      "Capabilities": [
+        "CAPABILITY_IAM"
+      ],
+      "Outputs": [
+        {
+          "OutputKey": "Panel",
+          "OutputValue": "https://eu-north-1.console.aws.amazon.com/cloudwatch/home?region=eu-north-1#dashboards/dashboard/s18-jesus"
+        },
+        {
+          "OutputKey": "LogGroup",
+          "OutputValue": "/thepower/s18-jesus"
+        },
+        {
+          "OutputKey": "ImagenInicial",
+          "OutputValue": "493013782374.dkr.ecr.eu-north-1.amazonaws.com/s18-jesus@sha256:b61ee1bd07137a0bd8ebc5bfce056a70c24b11de10bfee5900bf21b307d98b25"
+        },
+        {
+          "OutputKey": "Cluster",
+          "OutputValue": "s18-jesus",
+          "Description": "Variable ECS_CLUSTER del environment staging."
+        },
+        {
+          "OutputKey": "Service",
+          "OutputValue": "s18-jesus",
+          "Description": "Variable ECS_SERVICE del environment staging."
+        },
+        {
+          "OutputKey": "SecurityGroup",
+          "OutputValue": "sg-069f014a0bb088a0c",
+          "Description": "Variable ECS_SECURITY_GROUP del environment staging."
+        },
+        {
+          "OutputKey": "RolDesplegarArn",
+          "OutputValue": "arn:aws:iam::493013782374:role/s18-jesus-staging-RolDesplegar-mS7YCIrryOpA",
+          "Description": "Variable AWS_ROLE_DESPLEGAR del environment staging."
+        }
+      ],
+      "Tags": [],
+      "EnableTerminationProtection": false,
+      "DriftInformation": {
+        "StackDriftStatus": "NOT_CHECKED"
+      },
+      "LastOperations": [
+        {
+          "OperationType": "CREATE_STACK",
+          "OperationId": "883db2ac-d40d-46cf-a66c-3681128a9fae"
+        }
+      ]
+    }
+  ]
+}

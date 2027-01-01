@@ -1,0 +1,1 @@
+He verificado mediante la API de GitHub los cuatro SHA completos fijados en los workflows.

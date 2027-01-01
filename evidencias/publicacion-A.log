@@ -1,0 +1,879 @@
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	﻿2026-12-31T12:17:54.2664269Z Current runner version: '2.338.2'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2701317Z ##[group]Runner Image Provisioner
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2702749Z Hosted Compute Agent
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2703869Z Version: 20261111.635
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2705075Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2706502Z Build Date: 2026-11-11T01:49:01Z
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2708271Z Worker ID: {795982f1-9d0f-47e8-96ec-e13eab44e782}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2709733Z Region: eastus2
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2710771Z Cloud: Azure
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2711984Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2714729Z ##[group]Operating System
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2715955Z Ubuntu
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2716985Z 24.04.5
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2718186Z LTS
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2719334Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2720395Z ##[group]Runner Image
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2722134Z Image: ubuntu-24.04
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2723227Z Version: 20261129.29.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2725558Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2728557Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2730341Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2732238Z ##[group]GITHUB_TOKEN Permissions
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2735186Z Contents: read
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2736229Z Metadata: read
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2737262Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2740526Z Secret source: Actions
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2742225Z Cache mode: write
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.2743955Z Prepare workflow directory
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.3310234Z Prepare all required actions
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.3380475Z Getting action download info
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.6143409Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:54.7521435Z Download action repository 'astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2' (SHA:68559e99cc807c1eb7e9238fd43a15bba460eec2)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.1196676Z Uses: jjimnz11/thepower-cicd-aws/.github/workflows/comprobaciones.yml@refs/heads/main (c01ba930fbcc5d384c2f1eaf932e2db95bc67db8)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.1202132Z Complete job name: comprobaciones / Lock, análisis, tests e imagen
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2109580Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2110708Z with:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2111163Z   persist-credentials: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2111710Z   repository: jjimnz11/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2115585Z   token: ***
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2116010Z   ssh-strict: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2116442Z   ssh-user: git
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2116858Z   clean: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2117298Z   sparse-checkout-cone-mode: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2117961Z   fetch-depth: 1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2118392Z   fetch-tags: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2118825Z   show-progress: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2119260Z   lfs: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2119659Z   submodules: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2120091Z   set-safe-directory: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2120616Z   allow-unsafe-pr-checkout: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.2121408Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5390245Z Syncing repository: jjimnz11/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5393067Z ##[group]Getting Git version info
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5394368Z Working directory is '/home/runner/work/thepower-cicd-aws/thepower-cicd-aws'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5395677Z [command]/usr/bin/git version
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5487626Z git version 2.56.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5510351Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5521759Z Temporarily overriding HOME='/home/runner/work/_temp/5991136b-0e3b-499d-a5f5-537b1346cb2a' before making global git config changes
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5524168Z Adding repository directory to the temporary git global config as a safe directory
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5528337Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5583976Z Deleting the contents of '/home/runner/work/thepower-cicd-aws/thepower-cicd-aws'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5587545Z ##[group]Determining repository object format
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5589867Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5591213Z ##[group]Initializing the repository
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5595704Z [command]/usr/bin/git init /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5726087Z hint: Using 'master' as the name for the initial branch. This default branch name
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5727737Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5729127Z hint: to use in all of your new repositories, which will suppress this warning,
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5729893Z hint: call:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5730288Z hint:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5731145Z hint: 	git config --global init.defaultBranch <name>
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5731788Z hint:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5732375Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5733317Z hint: 'development'. The just-created branch can be renamed via this command:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5734098Z hint:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5734516Z hint: 	git branch -m <name>
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5735161Z hint:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5736267Z hint: Disable this message with "git config set advice.defaultBranchName false"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5740289Z Initialized empty Git repository in /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5754491Z [command]/usr/bin/git remote add origin https://github.com/jjimnz11/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5824661Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5825769Z ##[group]Disabling automatic garbage collection
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5828423Z [command]/usr/bin/git config --local gc.auto 0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5890956Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5892963Z ##[group]Setting up auth
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5894060Z Removing SSH command configuration
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5905775Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.5956059Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.6421278Z Removing HTTP extra header
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.6429096Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.6482999Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.6726167Z Removing includeIf entries pointing to credentials config files
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.6732545Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.6786954Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.7036888Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-c45c9cb2-4050-4dc4-92aa-a20fb8a4e8c6.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.7089929Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path /home/runner/work/_temp/git-credentials-c45c9cb2-4050-4dc4-92aa-a20fb8a4e8c6.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.7136113Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-c45c9cb2-4050-4dc4-92aa-a20fb8a4e8c6.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.7247446Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-c45c9cb2-4050-4dc4-92aa-a20fb8a4e8c6.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.7250851Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-c45c9cb2-4050-4dc4-92aa-a20fb8a4e8c6.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.7284591Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.7286693Z ##[group]Fetching the repository
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.7294092Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c01ba930fbcc5d384c2f1eaf932e2db95bc67db8:refs/remotes/origin/main
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.9808994Z From https://github.com/jjimnz11/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.9810601Z  * [new ref]         c01ba930fbcc5d384c2f1eaf932e2db95bc67db8 -> origin/main
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.9819524Z [command]/usr/bin/git branch --list --remote origin/main
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.9869059Z   origin/main
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.9877544Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.9914944Z c01ba930fbcc5d384c2f1eaf932e2db95bc67db8
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.9921547Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.9923516Z ##[group]Determining the checkout info
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.9925898Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:55.9927377Z [command]/usr/bin/git sparse-checkout disable
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0000067Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0048214Z ##[group]Checking out the ref
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0052392Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0153262Z Switched to a new branch 'main'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0161338Z branch 'main' set up to track 'origin/main'.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0170366Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0223489Z [command]/usr/bin/git log -1 --format=%H
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0261908Z c01ba930fbcc5d384c2f1eaf932e2db95bc67db8
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0272266Z ##[group]Removing auth
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0273786Z Removing SSH command configuration
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0276097Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0324679Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0572328Z Removing HTTP extra header
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0576162Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0626988Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0875909Z Removing includeIf entries pointing to credentials config files
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0879525Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0923023Z includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0926392Z includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0929729Z includeif.gitdir:/github/workspace/.git.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0931787Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0938052Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0971786Z /home/runner/work/_temp/git-credentials-c45c9cb2-4050-4dc4-92aa-a20fb8a4e8c6.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.0985932Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-c45c9cb2\-4050\-4dc4\-92aa\-a20fb8a4e8c6\.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1041458Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1077710Z /home/runner/work/_temp/git-credentials-c45c9cb2-4050-4dc4-92aa-a20fb8a4e8c6.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1089712Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-c45c9cb2\-4050\-4dc4\-92aa\-a20fb8a4e8c6\.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1138618Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1176065Z /github/runner_temp/git-credentials-c45c9cb2-4050-4dc4-92aa-a20fb8a4e8c6.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1187408Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-c45c9cb2\-4050\-4dc4\-92aa\-a20fb8a4e8c6\.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1235117Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1270966Z /github/runner_temp/git-credentials-c45c9cb2-4050-4dc4-92aa-a20fb8a4e8c6.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1281067Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-c45c9cb2\-4050\-4dc4\-92aa\-a20fb8a4e8c6\.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1329621Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1572709Z Removing credentials config '/home/runner/work/_temp/git-credentials-c45c9cb2-4050-4dc4-92aa-a20fb8a4e8c6.config'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.1581662Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2118837Z ##[group]Run astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2120479Z with:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2121331Z   version: 0.13.7
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2122297Z   activate-environment: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2123382Z   no-project: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2124797Z   working-directory: /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2135156Z   github-token: ***
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2136138Z   enable-cache: auto
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2138622Z   cache-dependency-glob: **/*requirements*.txt
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/*requirements*.in
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/*constraints*.txt
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/*constraints*.in
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/pyproject.toml
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/uv.lock
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/*.py.lock
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2141222Z   restore-cache: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2142208Z   save-cache: auto
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2143171Z   prune-cache: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2144255Z   cache-python: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2145281Z   ignore-nothing-to-cache: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2146437Z   ignore-empty-workdir: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2147623Z   download-from-astral-mirror: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2148911Z   add-problem-matchers: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2149952Z   quiet: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2150881Z   resolution-strategy: highest
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.2151943Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.4192281Z Fetching manifest data from https://releases.astral.sh/github/versions/main/v1/uv.ndjson ...
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.5142875Z Downloading uv from "https://releases.astral.sh/github/uv/releases/download/0.13.7/uv-x86_64-unknown-linux-gnu.tar.gz" ...
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:56.7041740Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/040a1466-a85b-4bfb-a2a1-9d4251f3c628 -f /home/runner/work/_temp/efccb9c9-ed65-4f3c-a70f-5bf1e9e52dd4
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.0022236Z Added /home/runner/.local/bin to the path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.0026123Z Added /opt/hostedtoolcache/uv/0.13.7/x86_64 to the path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.0028244Z Set UV_PYTHON_INSTALL_DIR to /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.0029575Z Added /home/runner/work/_temp/uv-python-dir to the path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.0056422Z Set UV_CACHE_DIR to /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.0057225Z Successfully installed uv version 0.13.7
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.0701010Z Searching files using cache dependency glob: /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/*requirements*.txt,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/*requirements*.in,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/*constraints*.txt,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/*constraints*.in,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/pyproject.toml,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/uv.lock,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/*.py.lock
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.1241327Z /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/pyproject.toml
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.1268045Z /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/uv.lock
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.1275778Z Found 2 files to hash.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.1382230Z Trying to restore cache from GitHub Actions cache with key: setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-24.04-3.12.3-f7c435f1e1714cedfa34c4c8b6e901fde85715a6a0e519e4ab6b267e6f170d7a
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.1962913Z No GitHub Actions cache found for key: setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-24.04-3.12.3-f7c435f1e1714cedfa34c4c8b6e901fde85715a6a0e519e4ab6b267e6f170d7a
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3145874Z ##[group]Run # --locked falla si uv.lock no corresponde a pyproject.toml: nadie instala «lo último».
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3146775Z ^[[36;1m# --locked falla si uv.lock no corresponde a pyproject.toml: nadie instala «lo último».^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3147336Z ^[[36;1muv sync --locked^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3147675Z ^[[36;1mecho "$PWD/.venv/bin" >> "$GITHUB_PATH"^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3148397Z ^[[36;1m# El archivo que usa Docker debe salir del mismo lock.^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3148986Z ^[[36;1muv export --locked --no-dev --no-emit-project --no-header --format requirements-txt \^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3149520Z ^[[36;1m  | diff -u requirements.lock -^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3199178Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3199626Z env:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3199973Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3200429Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3200863Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3374238Z Using CPython 3.12.3 interpreter at: /usr/bin/python3.12
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3374784Z Creating virtual environment at: .venv
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.3393560Z Resolved 33 packages in 0.75ms
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.4331047Z Downloading pydantic-core (2.1MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.4333549Z Downloading sympy (6.0MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.4336292Z Downloading pygments (1.2MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.4340141Z Downloading ruff (9.9MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.4345400Z Downloading networkx (2.0MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.4346153Z Downloading cfn-lint (5.4MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.6659837Z  Downloaded pygments
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.6999166Z  Downloaded pydantic-core
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.7007002Z  Downloaded networkx
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.7829938Z  Downloaded ruff
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.8421494Z  Downloaded sympy
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9191686Z  Downloaded cfn-lint
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9195783Z Prepared 31 packages in 579ms
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9982691Z Installed 31 packages in 78ms
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9983561Z  + annotated-doc==0.0.6
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9984122Z  + annotated-types==0.8.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9984514Z  + anyio==4.16.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9984943Z  + certifi==2026.10.23
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9985522Z  + cfn-lint==1.57.2
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9985939Z  + click==8.5.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9986404Z  + fastapi==0.143.3
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9986785Z  + h11==0.16.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9987328Z  + httpcore==1.0.9
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9988038Z  + httpx==0.28.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9988452Z  + idna==3.20
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9988923Z  + iniconfig==2.3.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9989285Z  + jsonpatch==1.47
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9989692Z  + jsonpointer==3.12
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9990173Z  + mpmath==1.3.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9990556Z  + networkx==3.7
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9991123Z  + opentelemetry-api==1.45.2
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9991453Z  + packaging==26.3
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9991931Z  + pluggy==1.7.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9992521Z  + pydantic==2.14.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9992979Z  + pydantic-core==2.50.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9993416Z  + pygments==2.21.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9993887Z  + pytest==9.1.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9994374Z  + pyyaml==6.0.3
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9994844Z  + regex==2026.11.15
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9995318Z  + ruff==0.17.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9995809Z  + starlette==1.10.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9996283Z  + sympy==1.14.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9996784Z  + typing-extensions==4.16.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9997281Z  + typing-inspection==0.4.5
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:57.9997783Z  + uvicorn==0.54.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0552409Z Resolved 33 packages in 0.89ms
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0606734Z ##[group]Run ruff check .
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0607043Z ^[[36;1mruff check .^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0607279Z ^[[36;1mruff format --check .^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0607531Z ^[[36;1mcfn-lint infra/*.yaml^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0652735Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0653112Z env:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0653403Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0653802Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0654112Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0801045Z All checks passed!
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:17:58.0886561Z 7 files already formatted
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:01.5980952Z ##[group]Run pytest
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:01.5981230Z ^[[36;1mpytest^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:01.6024195Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:01.6024540Z env:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:01.6024834Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:01.6025225Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:01.6025522Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:02.8906306Z ============================= test session starts ==============================
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:02.8906919Z platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.7.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:02.8907473Z rootdir: /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:02.8908243Z configfile: pyproject.toml
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:02.8908552Z testpaths: tests
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:02.8908839Z plugins: anyio-4.16.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:02.8909110Z collected 23 items
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:02.8909272Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1051341Z tests/test_api.py .......................                                [100%]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1051902Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1052168Z =============================== warnings summary ===============================
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1052862Z .venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1054764Z   /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1056231Z     from starlette.testclient import TestClient as TestClient  # noqa
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1056613Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1056889Z -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1057516Z ======================== 23 passed, 1 warning in 0.85s =========================
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1751307Z ##[group]Run docker build --provenance=false --build-arg "APP_VERSION=$GITHUB_SHA" \
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1752003Z ^[[36;1mdocker build --provenance=false --build-arg "APP_VERSION=$GITHUB_SHA" \^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1752435Z ^[[36;1m  -t api:comprobacion .^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1795193Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1795553Z env:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1795834Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1796231Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.1796541Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.8199371Z #0 building with "default" instance using docker driver
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.8199877Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.8200123Z #1 [internal] load build definition from Dockerfile
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.8200524Z #1 transferring dockerfile: 1.05kB done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.8200839Z #1 DONE 0.0s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.8200971Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.8201236Z #2 [auth] library/python:pull token for registry-1.docker.io
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.8201634Z #2 DONE 0.0s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.8201762Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:03.8202355Z #3 [internal] load metadata for docker.io/library/python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.0503478Z #3 DONE 0.4s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1770157Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1771025Z #4 [internal] load .dockerignore
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1772649Z #4 transferring context: 155B done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1773467Z #4 DONE 0.0s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1773668Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1773812Z #5 [internal] load build context
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1774222Z #5 transferring context: 17.35kB done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1774651Z #5 DONE 0.0s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1774837Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1775978Z #6 [1/5] FROM docker.io/library/python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1777793Z #6 resolve docker.io/library/python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1779387Z #6 sha256:0f086103b026048cc50cb5da25ec435c023c5241a83fc44daea593377abc61c4 1.75kB / 1.75kB done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1780518Z #6 sha256:313cf8f190a1abab00472c1f0c950c10486c22114bcd8aef2a8198fb587a6d18 5.68kB / 5.68kB done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1782794Z #6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 8.39MB / 28.25MB 0.1s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1784007Z #6 sha256:a47be7bff94f52aefb243d8b245b01c74976150bb88de60875c5eb7ac964f91e 3.34MB / 3.34MB 0.1s done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.1785193Z #6 sha256:8691b22c22a3e005c632ab6bc07b085b98dae9cc02d1d84de175849f997439c7 8.39MB / 13.68MB 0.1s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.3495352Z #6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 28.25MB / 28.25MB 0.1s done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.3496688Z #6 sha256:8691b22c22a3e005c632ab6bc07b085b98dae9cc02d1d84de175849f997439c7 13.68MB / 13.68MB 0.1s done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.3498131Z #6 sha256:88d15687540999237909e04714b1393c610db9dc2e13d82acd6356fa9bf8f092 249B / 249B 0.1s done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.3499282Z #6 sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df 6.55kB / 6.55kB done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:04.3500538Z #6 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 0.1s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:05.2871947Z #6 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 1.0s done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:05.4386675Z #6 extracting sha256:a47be7bff94f52aefb243d8b245b01c74976150bb88de60875c5eb7ac964f91e 0.1s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:05.5914010Z #6 extracting sha256:a47be7bff94f52aefb243d8b245b01c74976150bb88de60875c5eb7ac964f91e 0.1s done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.0051257Z #6 extracting sha256:8691b22c22a3e005c632ab6bc07b085b98dae9cc02d1d84de175849f997439c7
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.6472355Z #6 extracting sha256:8691b22c22a3e005c632ab6bc07b085b98dae9cc02d1d84de175849f997439c7 0.6s done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.6473608Z #6 extracting sha256:88d15687540999237909e04714b1393c610db9dc2e13d82acd6356fa9bf8f092
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.8421784Z #6 extracting sha256:88d15687540999237909e04714b1393c610db9dc2e13d82acd6356fa9bf8f092 done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.8422671Z #6 DONE 2.6s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.8422868Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.8423021Z #7 [2/5] WORKDIR /app
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.8423376Z #7 DONE 0.0s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.8423577Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.8423757Z #8 [3/5] COPY requirements.lock .
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.8424197Z #8 DONE 0.0s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.8424387Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:06.8425256Z #9 [4/5] RUN pip install --no-cache-dir --require-hashes -r requirements.lock     && groupadd --gid 10001 api && useradd --uid 10001 --gid api --no-create-home api
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.1598281Z #9 1.468 Collecting annotated-doc==0.0.6 (from -r requirements.lock (line 1))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.2599194Z #9 1.520   Downloading annotated_doc-0.0.6-py3-none-any.whl (5.3 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.2600519Z #9 1.534 Collecting annotated-types==0.8.0 (from -r requirements.lock (line 5))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.2601917Z #9 1.544   Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.2602557Z #9 1.568 Collecting anyio==4.16.0 (from -r requirements.lock (line 9))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.4052120Z #9 1.575   Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.4053233Z #9 1.611 Collecting certifi==2026.10.23 (from -r requirements.lock (line 15))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.4054336Z #9 1.617   Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.4055732Z #9 1.639 Collecting click==8.5.1 (from -r requirements.lock (line 21))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.4056645Z #9 1.646   Downloading click-8.5.1-py3-none-any.whl (126 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.4057442Z #9 1.714 Collecting fastapi==0.143.3 (from -r requirements.lock (line 25))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.5119345Z #9 1.721   Downloading fastapi-0.143.3-py3-none-any.whl (144 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.5120326Z #9 1.743 Collecting h11==0.16.0 (from -r requirements.lock (line 29))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.5121260Z #9 1.750   Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.5122084Z #9 1.768 Collecting httpcore==1.0.9 (from -r requirements.lock (line 35))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.5122905Z #9 1.775   Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.5123744Z #9 1.796 Collecting httpx==0.28.1 (from -r requirements.lock (line 39))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.5124529Z #9 1.803   Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.6664993Z #9 1.820 Collecting idna==3.20 (from -r requirements.lock (line 43))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.6665857Z #9 1.828   Downloading idna-3.20-py3-none-any.whl (69 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.6666974Z #9 1.849 Collecting opentelemetry-api==1.45.2 (from -r requirements.lock (line 49))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.6668146Z #9 1.857   Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.6669062Z #9 1.975 Collecting pydantic==2.14.1 (from -r requirements.lock (line 53))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:08.8242199Z #9 1.982   Downloading pydantic-2.14.1-py3-none-any.whl (488 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.3330795Z #9 2.641 Collecting pydantic-core==2.50.1 (from -r requirements.lock (line 59))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.4499733Z #9 2.649   Downloading pydantic_core-2.50.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.2 MB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.4500981Z #9 2.701      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 42.8 MB/s eta 0:00:00
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.4501593Z #9 2.733 Collecting starlette==1.10.0 (from -r requirements.lock (line 81))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.4502251Z #9 2.740   Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.4502857Z #9 2.758 Collecting typing-extensions==4.16.0 (from -r requirements.lock (line 85))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.6200367Z #9 2.765   Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.6201071Z #9 2.776 Collecting typing-inspection==0.4.5 (from -r requirements.lock (line 96))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.6201720Z #9 2.783   Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.6202692Z #9 2.811 Collecting uvicorn==0.54.0 (from -r requirements.lock (line 102))
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.6203242Z #9 2.818   Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:09.6204492Z #9 2.928 Installing collected packages: typing-extensions, idna, h11, click, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, opentelemetry-api, httpcore, anyio, starlette, pydantic, httpx, fastapi
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:10.6305418Z #9 3.939 Successfully installed annotated-doc-0.0.6 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.10.23 click-8.5.1 fastapi-0.143.3 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.20 opentelemetry-api-1.45.2 pydantic-2.14.1 pydantic-core-2.50.1 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.54.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:10.7477516Z #9 3.939 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:10.7480363Z #9 4.056 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:10.7480857Z #9 4.056 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:10.7481615Z #9 4.056 [notice] To update, run: pip install --upgrade pip
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:10.9095918Z #9 DONE 4.2s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.0748689Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.0750036Z #10 [5/5] COPY --chown=10001:10001 app.py .
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.0751131Z #10 DONE 0.0s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.0751627Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.0752002Z #11 exporting to image
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.0752633Z #11 exporting layers
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4530679Z #11 exporting layers 0.5s done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4729354Z #11 writing image sha256:397eb1105d6dda9312e03c1af9b9ce388eaa18a3c1fca2c832f8d8075ee7c5aa done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4730478Z #11 naming to docker.io/library/api:comprobacion done
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4730973Z #11 DONE 0.5s
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4832017Z ##[group]Run docker run --rm -d --name api --read-only --cap-drop ALL \
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4832545Z ^[[36;1mdocker run --rm -d --name api --read-only --cap-drop ALL \^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4832938Z ^[[36;1m  -p 127.0.0.1:8000:8000 api:comprobacion^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4833328Z ^[[36;1mbash scripts/smoke.sh http://127.0.0.1:8000 "$GITHUB_SHA"^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4833685Z ^[[36;1mdocker logs api^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4833909Z ^[[36;1mdocker stop api^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4875426Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4875784Z env:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4876068Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4876477Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.4876788Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.5235074Z 0fb20149672b40d6465140c03848649c1817b690bf176584f909062af062680c
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:11.7239138Z curl: (56) Recv failure: Connection reset by peer
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7418083Z GET /health -> {"estado":"ok","version":"c01ba930fbcc5d384c2f1eaf932e2db95bc67db8","modo":"demo"}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7576274Z POST /clasificar -> {"modo":"demo","modelo":"reglas-demo","version":"c01ba930fbcc5d384c2f1eaf932e2db95bc67db8","request_id":"2e8720ba-6b4a-499a-8b57-04f719e423a0","resultado":{"categoria":"acceso","prioridad":"media","respuesta":"Respuesta simulada: revisa el caso y aporta un identificador ficticio."}}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7680981Z POST /clasificar con texto vacío -> 422
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7714278Z SMOKE CORRECTO: versión c01ba930fbcc5d384c2f1eaf932e2db95bc67db8, modo demo
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7855780Z INFO:     Started server process [1]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7856324Z INFO:     Waiting for application startup.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7856840Z INFO:     Application startup complete.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7858835Z {"ts": "2026-12-31T12:18:13.740+00:00", "nivel": "INFO", "evento": "peticion", "request_id": "4292ac2d-580f-4242-87b7-a33a0e020fc1", "version": "c01ba930fbcc5d384c2f1eaf932e2db95bc67db8", "metodo": "GET", "ruta": "/health", "estado": 200, "duracion_ms": 1.5, "modo": "demo"}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7861288Z {"ts": "2026-12-31T12:18:13.756+00:00", "nivel": "INFO", "evento": "peticion", "request_id": "2e8720ba-6b4a-499a-8b57-04f719e423a0", "version": "c01ba930fbcc5d384c2f1eaf932e2db95bc67db8", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 1.0, "modo": "demo", "proveedor_ms": 0.0, "categoria": "acceso", "prioridad": "media"}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7863211Z {"ts": "2026-12-31T12:18:13.766+00:00", "nivel": "INFO", "evento": "peticion", "request_id": "d61cf249-d642-421f-b649-ab585445daea", "version": "c01ba930fbcc5d384c2f1eaf932e2db95bc67db8", "metodo": "POST", "ruta": "/clasificar", "estado": 422, "duracion_ms": 0.5, "modo": "demo"}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:13.7864328Z INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:14.1057476Z api
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:14.1241912Z Post job cleanup.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:14.2467076Z UV_CACHE_DIR is already set to /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:14.2472984Z UV_PYTHON_INSTALL_DIR is already set to /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:14.2476276Z Including uv cache path: /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:14.2722712Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/thepower-cicd-aws/thepower-cicd-aws --files-from manifest.txt --use-compress-program zstdmt
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.1118602Z Sent 28230527 of 28230527 (100.0%), 91.6 MBs/sec
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.2139189Z uv cache saved with key: setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-24.04-3.12.3-f7c435f1e1714cedfa34c4c8b6e901fde85715a6a0e519e4ab6b267e6f170d7a
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.3317155Z Post job cleanup.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4164623Z [command]/usr/bin/git version
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4214374Z git version 2.56.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4285012Z Temporarily overriding HOME='/home/runner/work/_temp/c01f8411-8f08-4b43-ab51-abd83dbfa0e3' before making global git config changes
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4286413Z Adding repository directory to the temporary git global config as a safe directory
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4292209Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4338739Z Removing SSH command configuration
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4348213Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4392525Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4672440Z Removing HTTP extra header
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4680283Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.4726580Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.5014635Z Removing includeIf entries pointing to credentials config files
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.5021850Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.5083595Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-31T12:18:15.5539184Z Cleaning up orphan processes
+Construir una vez y publicar en ECR	Set up job	﻿2026-12-31T12:18:19.7623457Z Current runner version: '2.338.2'
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7649455Z ##[group]Runner Image Provisioner
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7650266Z Hosted Compute Agent
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7650825Z Version: 20261111.635
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7651436Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7652731Z Build Date: 2026-11-11T01:49:01Z
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7653406Z Worker ID: {91f40b2c-dafb-436f-956a-570016dc61d5}
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7654055Z Region: eastus3
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7654688Z Cloud: Azure
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7655203Z ##[endgroup]
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7656552Z ##[group]Operating System
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7657136Z Ubuntu
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7657621Z 24.04.5
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7658078Z LTS
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7658605Z ##[endgroup]
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7659104Z ##[group]Runner Image
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7659641Z Image: ubuntu-24.04
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7660164Z Version: 20261129.29.1
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7661221Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7663159Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7664039Z ##[endgroup]
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7665078Z ##[group]GITHUB_TOKEN Permissions
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7667296Z Contents: read
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7667890Z Metadata: read
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7668382Z ##[endgroup]
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7670265Z Secret source: Actions
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7671104Z Cache mode: write
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.7671748Z Prepare workflow directory
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.8165927Z Prepare all required actions
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:19.8232565Z Getting action download info
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:20.1074310Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:20.2675271Z Download action repository 'aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd' (SHA:e1253824e5c10ff9df46874f81ed3ec929e19cfd)
+Construir una vez y publicar en ECR	Set up job	2026-12-31T12:18:20.6300516Z Complete job name: Construir una vez y publicar en ECR
+Construir una vez y publicar en ECR	Descargar el código	﻿2026-12-31T12:18:20.7021261Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7022587Z with:
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7023169Z   persist-credentials: false
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7023760Z   repository: jjimnz11/thepower-cicd-aws
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7027331Z   token: ***
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7027839Z   ssh-strict: true
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7028317Z   ssh-user: git
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7028801Z   clean: true
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7029288Z   sparse-checkout-cone-mode: true
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7029831Z   fetch-depth: 1
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7030335Z   fetch-tags: false
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7030873Z   show-progress: true
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7031360Z   lfs: false
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7031930Z   submodules: false
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7032435Z   set-safe-directory: true
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7033027Z   allow-unsafe-pr-checkout: false
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7033748Z env:
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7034197Z   AWS_REGION: eu-north-1
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7034748Z   REPOSITORIO: s18-jesus
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.7035241Z ##[endgroup]
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.9742324Z Syncing repository: jjimnz11/thepower-cicd-aws
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.9744511Z ##[group]Getting Git version info
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.9745319Z Working directory is '/home/runner/work/thepower-cicd-aws/thepower-cicd-aws'
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.9746500Z [command]/usr/bin/git version
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:20.9992793Z git version 2.56.1
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0016712Z ##[endgroup]
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0026186Z Temporarily overriding HOME='/home/runner/work/_temp/8c0c9294-4355-4d4f-b101-503b7227f50a' before making global git config changes
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0027876Z Adding repository directory to the temporary git global config as a safe directory
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0032659Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0089068Z Deleting the contents of '/home/runner/work/thepower-cicd-aws/thepower-cicd-aws'
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0095235Z ##[group]Determining repository object format
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0097141Z ##[endgroup]
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0098453Z ##[group]Initializing the repository
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0099739Z [command]/usr/bin/git init /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0255134Z hint: Using 'master' as the name for the initial branch. This default branch name
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0257130Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0258271Z hint: to use in all of your new repositories, which will suppress this warning,
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0259051Z hint: call:
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0259508Z hint:
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0260097Z hint: 	git config --global init.defaultBranch <name>
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0260724Z hint:
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0261335Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0262626Z hint: 'development'. The just-created branch can be renamed via this command:
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0263384Z hint:
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0263899Z hint: 	git branch -m <name>
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0264552Z hint:
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0265600Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0267170Z Initialized empty Git repository in /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0278773Z [command]/usr/bin/git remote add origin https://github.com/jjimnz11/thepower-cicd-aws
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0339072Z ##[endgroup]
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0340416Z ##[group]Disabling automatic garbage collection
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0343946Z [command]/usr/bin/git config --local gc.auto 0
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0375321Z ##[endgroup]
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0376626Z ##[group]Setting up auth
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0377488Z Removing SSH command configuration
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0381542Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0418907Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0775483Z Removing HTTP extra header
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0781510Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0810693Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.0995113Z Removing includeIf entries pointing to credentials config files
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.1000176Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.1029773Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.1213271Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-b314fd68-4cae-4894-ae77-8ebc157f056c.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.1247890Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path /home/runner/work/_temp/git-credentials-b314fd68-4cae-4894-ae77-8ebc157f056c.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.1279970Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-b314fd68-4cae-4894-ae77-8ebc157f056c.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.1313860Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-b314fd68-4cae-4894-ae77-8ebc157f056c.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.1349347Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-b314fd68-4cae-4894-ae77-8ebc157f056c.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.1377702Z ##[endgroup]
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.1378837Z ##[group]Fetching the repository
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.1384296Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +c01ba930fbcc5d384c2f1eaf932e2db95bc67db8:refs/remotes/origin/main
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4335642Z From https://github.com/jjimnz11/thepower-cicd-aws
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4337913Z  * [new ref]         c01ba930fbcc5d384c2f1eaf932e2db95bc67db8 -> origin/main
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4344701Z [command]/usr/bin/git branch --list --remote origin/main
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4379293Z   origin/main
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4388416Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4412535Z c01ba930fbcc5d384c2f1eaf932e2db95bc67db8
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4417528Z ##[endgroup]
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4419953Z ##[group]Determining the checkout info
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4422696Z ##[endgroup]
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4424171Z [command]/usr/bin/git sparse-checkout disable
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4670143Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4702457Z ##[group]Checking out the ref
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4705043Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4775027Z Switched to a new branch 'main'
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4780298Z branch 'main' set up to track 'origin/main'.
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4785657Z ##[endgroup]
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4824824Z [command]/usr/bin/git log -1 --format=%H
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4848854Z c01ba930fbcc5d384c2f1eaf932e2db95bc67db8
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4857204Z ##[group]Removing auth
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4860012Z Removing SSH command configuration
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4861920Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.4891157Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5073803Z Removing HTTP extra header
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5077169Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5109215Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5295714Z Removing includeIf entries pointing to credentials config files
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5299261Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5327225Z includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5330980Z includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5334581Z includeif.gitdir:/github/workspace/.git.path
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5336508Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5341221Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5356437Z /home/runner/work/_temp/git-credentials-b314fd68-4cae-4894-ae77-8ebc157f056c.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5367748Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-b314fd68\-4cae\-4894\-ae77\-8ebc157f056c\.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5401404Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5433663Z /home/runner/work/_temp/git-credentials-b314fd68-4cae-4894-ae77-8ebc157f056c.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5445929Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-b314fd68\-4cae\-4894\-ae77\-8ebc157f056c\.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5469938Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5493505Z /github/runner_temp/git-credentials-b314fd68-4cae-4894-ae77-8ebc157f056c.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5502308Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-b314fd68\-4cae\-4894\-ae77\-8ebc157f056c\.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5539211Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5563541Z /github/runner_temp/git-credentials-b314fd68-4cae-4894-ae77-8ebc157f056c.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5570526Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-b314fd68\-4cae\-4894\-ae77\-8ebc157f056c\.config
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5602694Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5781572Z Removing credentials config '/home/runner/work/_temp/git-credentials-b314fd68-4cae-4894-ae77-8ebc157f056c.config'
+Construir una vez y publicar en ECR	Descargar el código	2026-12-31T12:18:21.5791315Z ##[endgroup]
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	﻿2026-12-31T12:18:21.6201639Z ##[group]Run aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.6203702Z with:
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.6205181Z   role-to-assume: arn:aws:iam::493013782374:role/s18-jesus-registro-RolPublicar-9PkIbaqYjcLA
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.6206946Z   aws-region: eu-north-1
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.6208388Z   role-session-name: publicar-52963174330
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.6209588Z   mask-aws-account-id: true
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.6210637Z   audience: sts.amazonaws.com
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.6211632Z env:
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.6212875Z   AWS_REGION: eu-north-1
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.6214093Z   REPOSITORIO: s18-jesus
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.6215043Z ##[endgroup]
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:21.8933230Z Assuming role with OIDC
+Construir una vez y publicar en ECR	Obtener credenciales temporales de AWS (OIDC)	2026-12-31T12:18:22.3141774Z Authenticated as assumedRoleId AROAXFSPJJ5TPB47CTN4H:publicar-52963174330
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	﻿2026-12-31T12:18:22.7690574Z ##[group]Run CUENTA="$(aws sts get-caller-identity --query Account --output text)"
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7691497Z ^[[36;1mCUENTA="$(aws sts get-caller-identity --query Account --output text)"^[[0m
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7692507Z ^[[36;1mREGISTRO="$CUENTA.dkr.ecr.$AWS_REGION.amazonaws.com"^[[0m
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7693214Z ^[[36;1maws ecr get-login-password | docker login --username AWS --password-stdin "$REGISTRO"^[[0m
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7693940Z ^[[36;1mecho "registro=$REGISTRO" >> "$GITHUB_OUTPUT"^[[0m
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7694494Z ^[[36;1mecho "imagen=$REGISTRO/$REPOSITORIO:$GITHUB_SHA" >> "$GITHUB_OUTPUT"^[[0m
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7729631Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7730321Z env:
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7730696Z   AWS_REGION: eu-north-1
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7731168Z   REPOSITORIO: s18-jesus
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7731559Z   AWS_DEFAULT_REGION: eu-north-1
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7732556Z   AWS_ACCESS_KEY_ID: ***
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7733163Z   AWS_SECRET_ACCESS_KEY: ***
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7737783Z   AWS_SESSION_TOKEN: ***
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:22.7738193Z ##[endgroup]
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:28.1689376Z 
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:28.1690598Z WARNING! Your credentials are stored unencrypted in '/home/runner/.docker/config.json'.
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:28.1691640Z Configure a credential helper to remove this warning. See
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:28.1692525Z https://docs.docker.com/go/credential-store/
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:28.1692960Z 
+Construir una vez y publicar en ECR	Iniciar sesión de Docker en ECR	2026-12-31T12:18:28.1693392Z Login Succeeded
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	﻿2026-12-31T12:18:28.1773537Z ##[group]Run DIGEST="$(aws ecr describe-images --repository-name "$REPOSITORIO" \
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1774304Z ^[[36;1mDIGEST="$(aws ecr describe-images --repository-name "$REPOSITORIO" \^[[0m
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1774847Z ^[[36;1m  --image-ids "imageTag=$GITHUB_SHA" \^[[0m
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1775355Z ^[[36;1m  --query 'imageDetails[0].imageDigest' --output text 2>/dev/null || true)"^[[0m
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1775917Z ^[[36;1mif [[ "$DIGEST" =~ ^sha256:[0-9a-f]{64}$ ]]; then^[[0m
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1776645Z ^[[36;1m  echo "El commit ya estaba publicado: $DIGEST"^[[0m
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1777090Z ^[[36;1m  echo "existe=si" >> "$GITHUB_OUTPUT"^[[0m
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1777510Z ^[[36;1melse^[[0m
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1777835Z ^[[36;1m  echo "existe=no" >> "$GITHUB_OUTPUT"^[[0m
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1778301Z ^[[36;1mfi^[[0m
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1807982Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1808495Z env:
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1808823Z   AWS_REGION: eu-north-1
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1809247Z   REPOSITORIO: s18-jesus
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1809686Z   AWS_DEFAULT_REGION: eu-north-1
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1810224Z   AWS_ACCESS_KEY_ID: ***
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1810719Z   AWS_SECRET_ACCESS_KEY: ***
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1815413Z   AWS_SESSION_TOKEN: ***
+Construir una vez y publicar en ECR	Comprobar si este commit ya está publicado	2026-12-31T12:18:28.1815765Z ##[endgroup]
+Construir una vez y publicar en ECR	Construir la imagen	﻿2026-12-31T12:18:29.1614234Z ##[group]Run # linux/amd64 porque la tarea de Fargate es X86_64. --provenance=false publica
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1615005Z ^[[36;1m# linux/amd64 porque la tarea de Fargate es X86_64. --provenance=false publica^[[0m
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1615618Z ^[[36;1m# un único manifiesto: un artefacto, un digest.^[[0m
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1616074Z ^[[36;1mdocker build --platform linux/amd64 --provenance=false \^[[0m
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1616623Z ^[[36;1m  --build-arg "APP_VERSION=$GITHUB_SHA" -t "$IMAGEN" .^[[0m
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1644302Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1644778Z env:
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1645130Z   AWS_REGION: eu-north-1
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1645482Z   REPOSITORIO: s18-jesus
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1645863Z   AWS_DEFAULT_REGION: eu-north-1
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1646339Z   AWS_ACCESS_KEY_ID: ***
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1646774Z   AWS_SECRET_ACCESS_KEY: ***
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1651132Z   AWS_SESSION_TOKEN: ***
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1651627Z   IMAGEN: ***.dkr.ecr.eu-north-1.amazonaws.com/s18-jesus:c01ba930fbcc5d384c2f1eaf932e2db95bc67db8
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:29.1652473Z ##[endgroup]
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.4834450Z #0 building with "default" instance using docker driver
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.4835533Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.4836240Z #1 [internal] load build definition from Dockerfile
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.4837414Z #1 transferring dockerfile: 1.05kB 0.0s done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.4838208Z #1 DONE 0.0s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.4838930Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.4839338Z #2 [auth] library/python:pull token for registry-1.docker.io
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.6339784Z #2 DONE 0.0s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.6340219Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.6340966Z #3 [internal] load metadata for docker.io/library/python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:31.8953360Z #3 DONE 0.5s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0310807Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0312457Z #4 [internal] load .dockerignore
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0314174Z #4 transferring context: 155B done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0324984Z #4 DONE 0.0s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0325575Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0326197Z #5 [internal] load build context
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0327537Z #5 transferring context: 17.35kB done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0328435Z #5 DONE 0.0s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0328907Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0330122Z #6 [1/5] FROM docker.io/library/python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0332025Z #6 resolve docker.io/library/python:3.12-slim-bookworm@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df 0.0s done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0333883Z #6 sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df 6.55kB / 6.55kB done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0335229Z #6 sha256:0f086103b026048cc50cb5da25ec435c023c5241a83fc44daea593377abc61c4 1.75kB / 1.75kB done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0336402Z #6 sha256:313cf8f190a1abab00472c1f0c950c10486c22114bcd8aef2a8198fb587a6d18 5.68kB / 5.68kB done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0337634Z #6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 18.87MB / 28.25MB 0.1s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.0338939Z #6 sha256:a47be7bff94f52aefb243d8b245b01c74976150bb88de60875c5eb7ac964f91e 3.34MB / 3.34MB 0.1s done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.1817914Z #6 sha256:8691b22c22a3e005c632ab6bc07b085b98dae9cc02d1d84de175849f997439c7 7.34MB / 13.68MB 0.1s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.1818853Z #6 sha256:88d15687540999237909e04714b1393c610db9dc2e13d82acd6356fa9bf8f092 0B / 249B 0.1s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.2804670Z #6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 28.25MB / 28.25MB 0.2s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.2805596Z #6 sha256:8691b22c22a3e005c632ab6bc07b085b98dae9cc02d1d84de175849f997439c7 13.68MB / 13.68MB 0.2s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.2806628Z #6 sha256:88d15687540999237909e04714b1393c610db9dc2e13d82acd6356fa9bf8f092 249B / 249B 0.2s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.4214627Z #6 sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 28.25MB / 28.25MB 0.4s done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.4216372Z #6 sha256:8691b22c22a3e005c632ab6bc07b085b98dae9cc02d1d84de175849f997439c7 13.68MB / 13.68MB 0.4s done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.4219337Z #6 sha256:88d15687540999237909e04714b1393c610db9dc2e13d82acd6356fa9bf8f092 249B / 249B 0.4s done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:32.4221572Z #6 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 0.1s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:33.1677817Z #6 extracting sha256:dd051e1b8c92ff101fa3071ab97ea4924885942f15644e01c3dc095764e863e3 0.8s done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:33.1679768Z #6 extracting sha256:a47be7bff94f52aefb243d8b245b01c74976150bb88de60875c5eb7ac964f91e
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:33.4772327Z #6 extracting sha256:a47be7bff94f52aefb243d8b245b01c74976150bb88de60875c5eb7ac964f91e 0.1s done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:33.4773762Z #6 extracting sha256:8691b22c22a3e005c632ab6bc07b085b98dae9cc02d1d84de175849f997439c7 0.1s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.0415578Z #6 extracting sha256:8691b22c22a3e005c632ab6bc07b085b98dae9cc02d1d84de175849f997439c7 0.5s done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.2903160Z #6 extracting sha256:88d15687540999237909e04714b1393c610db9dc2e13d82acd6356fa9bf8f092
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.4995853Z #6 extracting sha256:88d15687540999237909e04714b1393c610db9dc2e13d82acd6356fa9bf8f092 done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.4997086Z #6 DONE 2.4s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.4997503Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.4998120Z #7 [2/5] WORKDIR /app
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.4998770Z #7 DONE 0.0s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.4999045Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.4999282Z #8 [3/5] COPY requirements.lock .
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.4999813Z #8 DONE 0.0s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.5000063Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:34.5000924Z #9 [4/5] RUN pip install --no-cache-dir --require-hashes -r requirements.lock     && groupadd --gid 10001 api && useradd --uid 10001 --gid api --no-create-home api
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.7017156Z #9 1.352 Collecting annotated-doc==0.0.6 (from -r requirements.lock (line 1))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.8052852Z #9 1.388   Downloading annotated_doc-0.0.6-py3-none-any.whl (5.3 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.8054089Z #9 1.396 Collecting annotated-types==0.8.0 (from -r requirements.lock (line 5))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.8055096Z #9 1.399   Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.8056076Z #9 1.412 Collecting anyio==4.16.0 (from -r requirements.lock (line 9))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.8056877Z #9 1.415   Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.8057669Z #9 1.441 Collecting certifi==2026.10.23 (from -r requirements.lock (line 15))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.8058215Z #9 1.444   Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.8058749Z #9 1.456 Collecting click==8.5.1 (from -r requirements.lock (line 21))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.9141250Z #9 1.459   Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.9142478Z #9 1.506 Collecting fastapi==0.143.3 (from -r requirements.lock (line 25))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.9143538Z #9 1.510   Downloading fastapi-0.143.3-py3-none-any.whl (144 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.9144410Z #9 1.522 Collecting h11==0.16.0 (from -r requirements.lock (line 29))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.9145346Z #9 1.524   Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.9146165Z #9 1.535 Collecting httpcore==1.0.9 (from -r requirements.lock (line 35))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.9146940Z #9 1.538   Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.9147791Z #9 1.552 Collecting httpx==0.28.1 (from -r requirements.lock (line 39))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.9148315Z #9 1.555   Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:35.9148842Z #9 1.565 Collecting idna==3.20 (from -r requirements.lock (line 43))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.0274017Z #9 1.568   Downloading idna-3.20-py3-none-any.whl (69 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.0275074Z #9 1.583 Collecting opentelemetry-api==1.45.2 (from -r requirements.lock (line 49))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.0275784Z #9 1.586   Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.0276424Z #9 1.678 Collecting pydantic==2.14.1 (from -r requirements.lock (line 53))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.1816237Z #9 1.682   Downloading pydantic-2.14.1-py3-none-any.whl (488 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.5542895Z #9 2.205 Collecting pydantic-core==2.50.1 (from -r requirements.lock (line 59))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7262406Z #9 2.209   Downloading pydantic_core-2.50.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.2 MB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7264069Z #9 2.215      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 684.4 MB/s eta 0:00:00
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7265348Z #9 2.239 Collecting starlette==1.10.0 (from -r requirements.lock (line 81))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7266279Z #9 2.242   Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7267411Z #9 2.254 Collecting typing-extensions==4.16.0 (from -r requirements.lock (line 85))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7268410Z #9 2.258   Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7269664Z #9 2.264 Collecting typing-inspection==0.4.5 (from -r requirements.lock (line 96))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7270703Z #9 2.267   Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7271635Z #9 2.287 Collecting uvicorn==0.54.0 (from -r requirements.lock (line 102))
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7272779Z #9 2.290   Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:36.7274502Z #9 2.377 Installing collected packages: typing-extensions, idna, h11, click, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, pydantic-core, opentelemetry-api, httpcore, anyio, starlette, pydantic, httpx, fastapi
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:37.6414036Z #9 3.292 Successfully installed annotated-doc-0.0.6 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.10.23 click-8.5.1 fastapi-0.143.3 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.20 opentelemetry-api-1.45.2 pydantic-2.14.1 pydantic-core-2.50.1 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 uvicorn-0.54.0
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:37.8811000Z #9 3.292 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:37.8813734Z #9 3.381 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:37.8814343Z #9 3.381 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:37.8815246Z #9 3.381 [notice] To update, run: pip install --upgrade pip
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:37.9887672Z #9 DONE 3.6s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:38.1596777Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:38.1597745Z #10 [5/5] COPY --chown=10001:10001 app.py .
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:38.1598435Z #10 DONE 0.0s
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:38.1602388Z 
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:38.1629941Z #11 exporting to image
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:38.1643371Z #11 exporting layers
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:39.0272853Z #11 exporting layers 1.0s done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:39.0507114Z #11 writing image sha256:1f7279b2f422cb481c3a3127116ffa0efe081f14fbcdb9e47777be5d293f6098 done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:39.0508936Z #11 naming to ***.dkr.ecr.eu-north-1.amazonaws.com/s18-jesus:c01ba930fbcc5d384c2f1eaf932e2db95bc67db8 done
+Construir una vez y publicar en ECR	Construir la imagen	2026-12-31T12:18:39.0509790Z #11 DONE 1.0s
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	﻿2026-12-31T12:18:39.0598473Z ##[group]Run docker run --rm -d --name api --read-only --cap-drop ALL \
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0599124Z ^[[36;1mdocker run --rm -d --name api --read-only --cap-drop ALL \^[[0m
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0599786Z ^[[36;1m  -p 127.0.0.1:8000:8000 "$IMAGEN"^[[0m
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0600246Z ^[[36;1mbash scripts/smoke.sh http://127.0.0.1:8000 "$GITHUB_SHA"^[[0m
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0600730Z ^[[36;1mdocker stop api^[[0m
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0629091Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0629723Z env:
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0630103Z   AWS_REGION: eu-north-1
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0630474Z   REPOSITORIO: s18-jesus
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0630847Z   AWS_DEFAULT_REGION: eu-north-1
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0631355Z   AWS_ACCESS_KEY_ID: ***
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0632096Z   AWS_SECRET_ACCESS_KEY: ***
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0636658Z   AWS_SESSION_TOKEN: ***
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0637224Z   IMAGEN: ***.dkr.ecr.eu-north-1.amazonaws.com/s18-jesus:c01ba930fbcc5d384c2f1eaf932e2db95bc67db8
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.0637780Z ##[endgroup]
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.1070145Z e32c6ccd65c506fc0cfb3d61ede14cc17b4c917441fb17f0d2ea46cb97855c97
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:39.7329752Z curl: (56) Recv failure: Connection reset by peer
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:41.7501406Z GET /health -> {"estado":"ok","version":"c01ba930fbcc5d384c2f1eaf932e2db95bc67db8","modo":"demo"}
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:41.7634815Z POST /clasificar -> {"modo":"demo","modelo":"reglas-demo","version":"c01ba930fbcc5d384c2f1eaf932e2db95bc67db8","request_id":"e895041e-893a-430a-8061-829f6a3d956e","resultado":{"categoria":"acceso","prioridad":"media","respuesta":"Respuesta simulada: revisa el caso y aporta un identificador ficticio."}}
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:41.7724118Z POST /clasificar con texto vacío -> 422
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:41.7751370Z SMOKE CORRECTO: versión c01ba930fbcc5d384c2f1eaf932e2db95bc67db8, modo demo
+Construir una vez y publicar en ECR	Probar exactamente la imagen que se va a publicar	2026-12-31T12:18:42.1231474Z api
+Construir una vez y publicar en ECR	Publicar en ECR	﻿2026-12-31T12:18:42.1305129Z ##[group]Run docker push "$IMAGEN"
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1305601Z ^[[36;1mdocker push "$IMAGEN"^[[0m
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1333084Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1333601Z env:
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1333926Z   AWS_REGION: eu-north-1
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1334302Z   REPOSITORIO: s18-jesus
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1334650Z   AWS_DEFAULT_REGION: eu-north-1
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1335267Z   AWS_ACCESS_KEY_ID: ***
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1335669Z   AWS_SECRET_ACCESS_KEY: ***
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1340160Z   AWS_SESSION_TOKEN: ***
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1340708Z   IMAGEN: ***.dkr.ecr.eu-north-1.amazonaws.com/s18-jesus:c01ba930fbcc5d384c2f1eaf932e2db95bc67db8
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.1341315Z ##[endgroup]
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.2023329Z The push refers to repository [***.dkr.ecr.eu-north-1.amazonaws.com/s18-jesus]
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6659827Z 74380d972196: Preparing
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6662165Z 56160e280acc: Preparing
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6663028Z b62be7f09e92: Preparing
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6663886Z aa00950e08ba: Preparing
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6664834Z 311a92d269bd: Preparing
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6665497Z 5e63f01f0cee: Preparing
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6666016Z a3cfe7313396: Preparing
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6666649Z 1d7b9dd8778e: Preparing
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6667071Z a3cfe7313396: Waiting
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6667635Z 1d7b9dd8778e: Waiting
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:42.6671319Z 5e63f01f0cee: Waiting
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:44.8988427Z aa00950e08ba: Pushed
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:44.9074479Z 74380d972196: Pushed
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:44.9747176Z b62be7f09e92: Pushed
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:45.4121391Z 311a92d269bd: Pushed
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:46.1048088Z 56160e280acc: Pushed
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:48.5673453Z a3cfe7313396: Pushed
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:49.9627760Z 5e63f01f0cee: Pushed
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:51.6170731Z 1d7b9dd8778e: Pushed
+Construir una vez y publicar en ECR	Publicar en ECR	2026-12-31T12:18:55.0112972Z c01ba930fbcc5d384c2f1eaf932e2db95bc67db8: digest: sha256:b61ee1bd07137a0bd8ebc5bfce056a70c24b11de10bfee5900bf21b307d98b25 size: 1992
+Construir una vez y publicar en ECR	Registrar el digest	﻿2026-12-31T12:18:55.0188903Z ##[group]Run # El digest lo calcula el registro a partir del contenido: es la identidad
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0190042Z ^[[36;1m# El digest lo calcula el registro a partir del contenido: es la identidad^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0190901Z ^[[36;1m# que usaremos para desplegar y para volver atrás.^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0191722Z ^[[36;1mDIGEST="$(aws ecr describe-images --repository-name "$REPOSITORIO" \^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0193203Z ^[[36;1m  --image-ids "imageTag=$GITHUB_SHA" \^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0194105Z ^[[36;1m  --query 'imageDetails[0].imageDigest' --output text)"^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0195010Z ^[[36;1m[[ "$DIGEST" =~ ^sha256:[0-9a-f]{64}$ ]] || { echo "::error::ECR no devolvió un digest"; exit 1; }^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0195799Z ^[[36;1m{^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0196261Z ^[[36;1m  echo "### Imagen publicada"^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0196872Z ^[[36;1m  echo ""^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0197422Z ^[[36;1m  echo "| Dato | Valor |"^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0198052Z ^[[36;1m  echo "|---|---|"^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0198796Z ^[[36;1m  echo "| Commit | \`$GITHUB_SHA\` |"^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0199515Z ^[[36;1m  echo "| Repositorio ECR | \`$REPOSITORIO\` |"^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0200204Z ^[[36;1m  echo "| Etiqueta inmutable | \`$GITHUB_SHA\` |"^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0200860Z ^[[36;1m  echo "| **Digest** | \`$DIGEST\` |"^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0201416Z ^[[36;1m  echo ""^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0202478Z ^[[36;1m  echo "Para desplegar: Actions → «Desplegar · staging» → Run workflow (rama main) con este digest."^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0204013Z ^[[36;1m} >> "$GITHUB_STEP_SUMMARY"^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0204639Z ^[[36;1mecho "Digest publicado: $DIGEST"^[[0m
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0236319Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0236806Z env:
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0237287Z   AWS_REGION: eu-north-1
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0237628Z   REPOSITORIO: s18-jesus
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0238017Z   AWS_DEFAULT_REGION: eu-north-1
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0238863Z   AWS_ACCESS_KEY_ID: ***
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0239738Z   AWS_SECRET_ACCESS_KEY: ***
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0244649Z   AWS_SESSION_TOKEN: ***
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:55.0244985Z ##[endgroup]
+Construir una vez y publicar en ECR	Registrar el digest	2026-12-31T12:18:56.0473391Z Digest publicado: sha256:b61ee1bd07137a0bd8ebc5bfce056a70c24b11de10bfee5900bf21b307d98b25
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	﻿2026-12-31T12:18:56.0532716Z ##[group]Run docker logout "$REGISTRO"
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0533173Z ^[[36;1mdocker logout "$REGISTRO"^[[0m
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0559708Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0560229Z env:
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0560516Z   AWS_REGION: eu-north-1
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0560933Z   REPOSITORIO: s18-jesus
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0561271Z   AWS_DEFAULT_REGION: eu-north-1
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0561882Z   AWS_ACCESS_KEY_ID: ***
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0562328Z   AWS_SECRET_ACCESS_KEY: ***
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0566711Z   AWS_SESSION_TOKEN: ***
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0567150Z   REGISTRO: ***.dkr.ecr.eu-north-1.amazonaws.com
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0567532Z ##[endgroup]
+Construir una vez y publicar en ECR	Cerrar la sesión de Docker	2026-12-31T12:18:56.0727992Z Removing login credentials for ***.dkr.ecr.eu-north-1.amazonaws.com
+Construir una vez y publicar en ECR	Post Obtener credenciales temporales de AWS (OIDC)	﻿2026-12-31T12:18:56.0901756Z Post job cleanup.
+Construir una vez y publicar en ECR	Post Descargar el código	﻿2026-12-31T12:18:56.1705765Z Post job cleanup.
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.2563788Z [command]/usr/bin/git version
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.2602040Z git version 2.56.1
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.2678067Z Temporarily overriding HOME='/home/runner/work/_temp/601fb16e-5a93-4346-b686-e1b0a0e023e1' before making global git config changes
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.2679953Z Adding repository directory to the temporary git global config as a safe directory
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.2682715Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.2723847Z Removing SSH command configuration
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.2730362Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.2763636Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.3000770Z Removing HTTP extra header
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.3001421Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.3046003Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.3239032Z Removing includeIf entries pointing to credentials config files
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.3247069Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Construir una vez y publicar en ECR	Post Descargar el código	2026-12-31T12:18:56.3278883Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Construir una vez y publicar en ECR	Complete job	﻿2026-12-31T12:18:56.3707555Z Cleaning up orphan processes

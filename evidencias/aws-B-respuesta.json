@@ -1,0 +1,19 @@
+{
+  "digest": "sha256:b6402b4e26df501af460db02ec8086af20716f49a36f42ddd73e7a91f09efbff",
+  "taskDefinition": "arn:aws:ecs:eu-north-1:493013782374:task-definition/s18-jesus:3",
+  "health": {
+    "status": 200,
+    "body": {
+      "estado": "ok",
+      "version": "38062060c8aa113020fd0adb1eed7ac335a0b3ac",
+      "modo": "demo"
+    }
+  },
+  "consulta_baja": {
+    "status": 500,
+    "body": {
+      "error": "error_interno",
+      "request_id": "ebbde184-2c3a-40b2-9bdf-112e6c766dfd"
+    }
+  }
+}
