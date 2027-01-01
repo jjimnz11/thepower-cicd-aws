@@ -1,0 +1,40 @@
+{
+    "StackResources": [
+        {
+            "StackName": "s18-jesus-registro",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-registro/2b7f2ee0-048a-11f2-8574-0affd2ab3e73",
+            "LogicalResourceId": "ProveedorGitHub",
+            "PhysicalResourceId": "arn:aws:iam::493013782374:oidc-provider/token.actions.githubusercontent.com",
+            "ResourceType": "AWS::IAM::OIDCProvider",
+            "Timestamp": "2026-12-30T19:49:57.939000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-registro",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-registro/2b7f2ee0-048a-11f2-8574-0affd2ab3e73",
+            "LogicalResourceId": "Repositorio",
+            "PhysicalResourceId": "s18-jesus",
+            "ResourceType": "AWS::ECR::Repository",
+            "Timestamp": "2026-12-30T19:49:57.450000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        },
+        {
+            "StackName": "s18-jesus-registro",
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-registro/2b7f2ee0-048a-11f2-8574-0affd2ab3e73",
+            "LogicalResourceId": "RolPublicar",
+            "PhysicalResourceId": "s18-jesus-registro-RolPublicar-9PkIbaqYjcLA",
+            "ResourceType": "AWS::IAM::Role",
+            "Timestamp": "2026-12-30T19:50:16.196000+00:00",
+            "ResourceStatus": "CREATE_COMPLETE",
+            "DriftInformation": {
+                "StackResourceDriftStatus": "NOT_CHECKED"
+            }
+        }
+    ]
+}

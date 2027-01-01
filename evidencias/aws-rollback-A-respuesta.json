@@ -1,0 +1,26 @@
+{
+  "digest": "sha256:b61ee1bd07137a0bd8ebc5bfce056a70c24b11de10bfee5900bf21b307d98b25",
+  "taskDefinition": "arn:aws:ecs:eu-north-1:493013782374:task-definition/s18-jesus:4",
+  "health": {
+    "status": 200,
+    "body": {
+      "estado": "ok",
+      "version": "c01ba930fbcc5d384c2f1eaf932e2db95bc67db8",
+      "modo": "demo"
+    }
+  },
+  "consulta_baja": {
+    "status": 200,
+    "body": {
+      "modo": "demo",
+      "modelo": "reglas-demo",
+      "version": "c01ba930fbcc5d384c2f1eaf932e2db95bc67db8",
+      "request_id": "720fac61-9725-4dba-aa0c-af76b7a66056",
+      "resultado": {
+        "categoria": "consulta",
+        "prioridad": "baja",
+        "respuesta": "Respuesta simulada: revisa el caso y aporta un identificador ficticio."
+      }
+    }
+  }
+}

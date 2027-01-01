@@ -1,0 +1,64 @@
+{
+    "Stacks": [
+        {
+            "StackId": "arn:aws:cloudformation:eu-north-1:493013782374:stack/s18-jesus-registro/2b7f2ee0-048a-11f2-8574-0affd2ab3e73",
+            "StackName": "s18-jesus-registro",
+            "ChangeSetId": "arn:aws:cloudformation:eu-north-1:493013782374:changeSet/awscli-cloudformation-package-deploy-1798660187/80ea31cb-83fd-433a-8300-6da933383881",
+            "Description": "S18 (1 de 2): registro privado de imagenes con etiquetas inmutables, proveedor OIDC de GitHub y rol que solo puede publicar imagenes desde la rama main. No despliega nada.",
+            "Parameters": [
+                {
+                    "ParameterKey": "CrearProveedorOidc",
+                    "ParameterValue": "si"
+                },
+                {
+                    "ParameterKey": "SubPublicar",
+                    "ParameterValue": "repo:jjimnz11@236198853/thepower-cicd-aws@1518560441:ref:refs/heads/main"
+                },
+                {
+                    "ParameterKey": "Lab",
+                    "ParameterValue": "s18-jesus"
+                }
+            ],
+            "CreationTime": "2026-12-30T19:49:48.433000+00:00",
+            "LastUpdatedTime": "2026-12-30T19:49:54.064000+00:00",
+            "RollbackConfiguration": {},
+            "StackStatus": "CREATE_COMPLETE",
+            "DisableRollback": false,
+            "DeploymentConfig": {
+                "Mode": "STANDARD",
+                "DisableRollback": false
+            },
+            "NotificationARNs": [],
+            "Capabilities": [
+                "CAPABILITY_IAM"
+            ],
+            "Outputs": [
+                {
+                    "OutputKey": "RepositoryName",
+                    "OutputValue": "s18-jesus",
+                    "Description": "Variable ECR_REPOSITORY del repositorio de GitHub."
+                },
+                {
+                    "OutputKey": "RepositoryUri",
+                    "OutputValue": "493013782374.dkr.ecr.eu-north-1.amazonaws.com/s18-jesus"
+                },
+                {
+                    "OutputKey": "RolPublicarArn",
+                    "OutputValue": "arn:aws:iam::493013782374:role/s18-jesus-registro-RolPublicar-9PkIbaqYjcLA",
+                    "Description": "Variable AWS_ROLE_PUBLICAR del repositorio de GitHub."
+                }
+            ],
+            "Tags": [],
+            "EnableTerminationProtection": false,
+            "DriftInformation": {
+                "StackDriftStatus": "NOT_CHECKED"
+            },
+            "LastOperations": [
+                {
+                    "OperationType": "CREATE_STACK",
+                    "OperationId": "24c4e5ac-8641-4039-81a7-fd9191dc63c8"
+                }
+            ]
+        }
+    ]
+}

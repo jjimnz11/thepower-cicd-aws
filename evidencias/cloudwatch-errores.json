@@ -1,0 +1,33 @@
+{
+    "events": [
+        {
+            "logStreamName": "api/api/69434cc4d8754dfeb7438a1776234052",
+            "timestamp": 1798720323891,
+            "message": "{\"ts\": \"2026-12-31T12:32:03.891+00:00\", \"nivel\": \"ERROR\", \"evento\": \"excepcion\", \"request_id\": \"c2c94488-1a57-473f-a739-3efefad32d86\", \"version\": \"38062060c8aa113020fd0adb1eed7ac335a0b3ac\", \"error_tipo\": \"KeyError\", \"traza\": \"Traceback (most recent call last):\\n  File \\\"/app/app.py\\\", line 222, in observar\\n    respuesta = await call_next(request)\\n                ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py\\\", line 179, in call_next\\n    raise app_exc from app_exc.__cause__ or app_exc.__context__\\n  File \\\"/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py\\\", line 149, in coro\\n    await self.app(scope, receive_or_disconnect, send_no_error)\\n  File \\\"/usr/local/lib/python3.12/site-packages/starlette/middleware/exceptions.py\\\", line 63, in __call__\\n    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)\\n  File \\\"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\\\", line 53, in wrapped_app\\n    raise exc\\n  File \\\"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\\\", line 42, in wrapped_app\\n    await app(scope, receive, sender)\\nKeyError: 'baja'\\n\"}",
+            "ingestionTime": 1798720328459,
+            "eventId": "40112803626511665556599706553863451159901566294084026369"
+        },
+        {
+            "logStreamName": "api/api/69434cc4d8754dfeb7438a1776234052",
+            "timestamp": 1798720323891,
+            "message": "{\"ts\": \"2026-12-31T12:32:03.891+00:00\", \"nivel\": \"ERROR\", \"evento\": \"peticion\", \"request_id\": \"c2c94488-1a57-473f-a739-3efefad32d86\", \"version\": \"38062060c8aa113020fd0adb1eed7ac335a0b3ac\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 500, \"duracion_ms\": 1.7, \"modo\": \"demo\", \"proveedor_ms\": 0.0, \"categoria\": \"consulta\", \"prioridad\": \"baja\"}",
+            "ingestionTime": 1798720328459,
+            "eventId": "40112803626511665556599706553863451159901566294084026370"
+        },
+        {
+            "logStreamName": "api/api/69434cc4d8754dfeb7438a1776234052",
+            "timestamp": 1798720337312,
+            "message": "{\"ts\": \"2026-12-31T12:32:17.312+00:00\", \"nivel\": \"ERROR\", \"evento\": \"excepcion\", \"request_id\": \"ebbde184-2c3a-40b2-9bdf-112e6c766dfd\", \"version\": \"38062060c8aa113020fd0adb1eed7ac335a0b3ac\", \"error_tipo\": \"KeyError\", \"traza\": \"Traceback (most recent call last):\\n  File \\\"/app/app.py\\\", line 222, in observar\\n    respuesta = await call_next(request)\\n                ^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py\\\", line 179, in call_next\\n    raise app_exc from app_exc.__cause__ or app_exc.__context__\\n  File \\\"/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py\\\", line 149, in coro\\n    await self.app(scope, receive_or_disconnect, send_no_error)\\n  File \\\"/usr/local/lib/python3.12/site-packages/starlette/middleware/exceptions.py\\\", line 63, in __call__\\n    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)\\n  File \\\"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\\\", line 53, in wrapped_app\\n    raise exc\\n  File \\\"/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py\\\", line 42, in wrapped_app\\n    await app(scope, receive, sender)\\nKeyError: 'baja'\\n\"}",
+            "ingestionTime": 1798720338473,
+            "eventId": "40112803925809966866079199748520779207380040499193577474"
+        },
+        {
+            "logStreamName": "api/api/69434cc4d8754dfeb7438a1776234052",
+            "timestamp": 1798720337312,
+            "message": "{\"ts\": \"2026-12-31T12:32:17.312+00:00\", \"nivel\": \"ERROR\", \"evento\": \"peticion\", \"request_id\": \"ebbde184-2c3a-40b2-9bdf-112e6c766dfd\", \"version\": \"38062060c8aa113020fd0adb1eed7ac335a0b3ac\", \"metodo\": \"POST\", \"ruta\": \"/clasificar\", \"estado\": 500, \"duracion_ms\": 1.2, \"modo\": \"demo\", \"proveedor_ms\": 0.0, \"categoria\": \"consulta\", \"prioridad\": \"baja\"}",
+            "ingestionTime": 1798720338473,
+            "eventId": "40112803925809966866079199748520779207380040499193577475"
+        }
+    ],
+    "searchedLogStreams": []
+}

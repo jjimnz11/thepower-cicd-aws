@@ -1,0 +1,387 @@
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	﻿2026-12-30T23:24:05.8975227Z Current runner version: '2.338.2'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8991413Z ##[group]Runner Image Provisioner
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8992043Z Hosted Compute Agent
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8992444Z Version: 20261111.635
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8992903Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8993403Z Build Date: 2026-11-11T01:49:01Z
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8993862Z Worker ID: {696f059b-b972-477b-b20c-b5c980c27ad3}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8994388Z Region: us-west-2
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8994765Z Cloud: AWS
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8995128Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8996309Z ##[group]Operating System
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8996723Z Ubuntu
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8997123Z 24.04.5
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8997477Z LTS
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8997828Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8998206Z ##[group]Runner Image
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8998614Z Image: ubuntu-24.04
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8999024Z Version: 20261129.29.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.8999944Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9001021Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9001692Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9002597Z ##[group]GITHUB_TOKEN Permissions
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9004101Z Contents: read
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9004517Z Metadata: read
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9004899Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9006583Z Secret source: Actions
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9007207Z Cache mode: write
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9007665Z Prepare workflow directory
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9270315Z Prepare all required actions
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:05.9320344Z Getting action download info
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:06.3879784Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.2165033Z Download action repository 'astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2' (SHA:68559e99cc807c1eb7e9238fd43a15bba460eec2)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7196311Z Uses: jjimnz11/thepower-cicd-aws/.github/workflows/comprobaciones.yml@refs/pull/2/merge (96ae521ef184d1bd59f4b308e2edb1afffff0c67)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7199395Z Complete job name: comprobaciones / Lock, análisis, tests e imagen
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7761726Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7762445Z with:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7762766Z   persist-credentials: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7763079Z   repository: jjimnz11/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7765213Z   token: ***
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7765729Z   ssh-strict: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7765995Z   ssh-user: git
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7766255Z   clean: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7766519Z   sparse-checkout-cone-mode: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7766798Z   fetch-depth: 1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7767081Z   fetch-tags: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7767415Z   show-progress: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7767678Z   lfs: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7767933Z   submodules: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7768195Z   set-safe-directory: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7768564Z   allow-unsafe-pr-checkout: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:07.7769001Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.1310423Z Syncing repository: jjimnz11/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.1312285Z ##[group]Getting Git version info
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.1312874Z Working directory is '/home/runner/work/thepower-cicd-aws/thepower-cicd-aws'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.1313594Z [command]/usr/bin/git version
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.2846392Z git version 2.56.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.2860416Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.2867849Z Temporarily overriding HOME='/home/runner/work/_temp/3196bcf7-fe63-4a2d-a959-ab2b8a94e67c' before making global git config changes
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.2868477Z Adding repository directory to the temporary git global config as a safe directory
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.2871977Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.3201864Z Deleting the contents of '/home/runner/work/thepower-cicd-aws/thepower-cicd-aws'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.3203866Z ##[group]Determining repository object format
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.3204527Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.3204926Z ##[group]Initializing the repository
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.3208278Z [command]/usr/bin/git init /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4185939Z hint: Using 'master' as the name for the initial branch. This default branch name
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4186645Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4187112Z hint: to use in all of your new repositories, which will suppress this warning,
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4187503Z hint: call:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4187742Z hint:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4188036Z hint: 	git config --global init.defaultBranch <name>
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4188374Z hint:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4188685Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4189171Z hint: 'development'. The just-created branch can be renamed via this command:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4189536Z hint:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4189813Z hint: 	git branch -m <name>
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4190060Z hint:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4190404Z hint: Disable this message with "git config set advice.defaultBranchName false"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4210383Z Initialized empty Git repository in /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4211407Z [command]/usr/bin/git remote add origin https://github.com/jjimnz11/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4260638Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4261028Z ##[group]Disabling automatic garbage collection
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4263998Z [command]/usr/bin/git config --local gc.auto 0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4287971Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4288525Z ##[group]Setting up auth
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4289055Z Removing SSH command configuration
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4292707Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.4320246Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6100472Z Removing HTTP extra header
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6103771Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6125776Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6268113Z Removing includeIf entries pointing to credentials config files
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6271643Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6296219Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6452929Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-e18cddcf-facf-4c31-bddb-500092be8d40.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6483428Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path /home/runner/work/_temp/git-credentials-e18cddcf-facf-4c31-bddb-500092be8d40.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6500366Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-e18cddcf-facf-4c31-bddb-500092be8d40.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6521064Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-e18cddcf-facf-4c31-bddb-500092be8d40.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6541940Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-e18cddcf-facf-4c31-bddb-500092be8d40.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6561964Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6562754Z ##[group]Fetching the repository
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:10.6567271Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +96ae521ef184d1bd59f4b308e2edb1afffff0c67:refs/remotes/pull/2/merge
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0646567Z From https://github.com/jjimnz11/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0646987Z  * [new ref]         96ae521ef184d1bd59f4b308e2edb1afffff0c67 -> pull/2/merge
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0650725Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0651161Z ##[group]Determining the checkout info
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0651743Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0655053Z [command]/usr/bin/git sparse-checkout disable
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0707923Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0729683Z ##[group]Checking out the ref
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0733032Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/2/merge
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0790583Z Note: switching to 'refs/remotes/pull/2/merge'.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0790815Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0790984Z You are in 'detached HEAD' state. You can look around, make experimental
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0791327Z changes and commit them, and you can discard any commits you make in this
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0791665Z state without impacting any branches by switching back to a branch.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0791858Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0792022Z If you want to create a new branch to retain commits you create, you may
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0792328Z do so (now or later) by using -c with the switch command. Example:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0792496Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0792587Z   git switch -c <new-branch-name>
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0792712Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0792787Z Or undo this operation with:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0792899Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0792959Z   git switch -
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0793070Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0793389Z Turn off this advice by setting config variable advice.detachedHead to false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0793634Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0794013Z HEAD is now at 96ae521 Merge 23db14b64ad1a4d46689e8ffb9ae8aa20b9b8038 into 9a422ba13c3c77eb0d0503f99d95ca9da3756830
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0800165Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0839693Z [command]/usr/bin/git log -1 --format=%H
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0859507Z 96ae521ef184d1bd59f4b308e2edb1afffff0c67
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0867592Z ##[group]Removing auth
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0867813Z Removing SSH command configuration
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0868102Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.0890639Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1033559Z Removing HTTP extra header
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1036618Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1059142Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1199749Z Removing includeIf entries pointing to credentials config files
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1202490Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1225568Z includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1226405Z includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1226993Z includeif.gitdir:/github/workspace/.git.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1227439Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1231377Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1248479Z /home/runner/work/_temp/git-credentials-e18cddcf-facf-4c31-bddb-500092be8d40.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1254817Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-e18cddcf\-facf\-4c31\-bddb\-500092be8d40\.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1280770Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1298020Z /home/runner/work/_temp/git-credentials-e18cddcf-facf-4c31-bddb-500092be8d40.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1303815Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-e18cddcf\-facf\-4c31\-bddb\-500092be8d40\.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1326246Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1342575Z /github/runner_temp/git-credentials-e18cddcf-facf-4c31-bddb-500092be8d40.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1347235Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-e18cddcf\-facf\-4c31\-bddb\-500092be8d40\.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1371586Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1388300Z /github/runner_temp/git-credentials-e18cddcf-facf-4c31-bddb-500092be8d40.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1392698Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-e18cddcf\-facf\-4c31\-bddb\-500092be8d40\.config
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1415112Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1555617Z Removing credentials config '/home/runner/work/_temp/git-credentials-e18cddcf-facf-4c31-bddb-500092be8d40.config'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1560998Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1755239Z ##[group]Run astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1755910Z with:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1756084Z   version: 0.13.7
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1756416Z   activate-environment: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1756665Z   no-project: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1756980Z   working-directory: /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1759106Z   github-token: ***
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1759331Z   enable-cache: auto
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1759801Z   cache-dependency-glob: **/*requirements*.txt
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/*requirements*.in
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/*constraints*.txt
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/*constraints*.in
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/pyproject.toml
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/uv.lock
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	**/*.py.lock
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1760281Z   restore-cache: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1760499Z   save-cache: auto
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1760724Z   prune-cache: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1760958Z   cache-python: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1761152Z   ignore-nothing-to-cache: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1761361Z   ignore-empty-workdir: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1761628Z   download-from-astral-mirror: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1761841Z   add-problem-matchers: true
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1762099Z   quiet: false
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1762256Z   resolution-strategy: highest
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.1762433Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.3547805Z Fetching manifest data from https://releases.astral.sh/github/versions/main/v1/uv.ndjson ...
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.4287622Z Downloading uv from "https://releases.astral.sh/github/uv/releases/download/0.13.7/uv-x86_64-unknown-linux-gnu.tar.gz" ...
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.5738231Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/c8309fcb-aead-45f4-90ce-645283275cf3 -f /home/runner/work/_temp/208bff54-b0ba-4af5-8358-7872f7b67723
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.8417325Z Added /home/runner/.local/bin to the path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.8417801Z Added /opt/hostedtoolcache/uv/0.13.7/x86_64 to the path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.8418447Z Set UV_PYTHON_INSTALL_DIR to /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.8419156Z Added /home/runner/work/_temp/uv-python-dir to the path
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.8437168Z Set UV_CACHE_DIR to /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.8437456Z Successfully installed uv version 0.13.7
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.8844186Z Searching files using cache dependency glob: /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/*requirements*.txt,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/*requirements*.in,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/*constraints*.txt,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/*constraints*.in,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/pyproject.toml,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/uv.lock,/home/runner/work/thepower-cicd-aws/thepower-cicd-aws/**/*.py.lock
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.9537865Z /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/pyproject.toml
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.9551382Z /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/uv.lock
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.9556109Z Found 2 files to hash.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:11.9596130Z Trying to restore cache from GitHub Actions cache with key: setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-24.04-3.12.3-f7c435f1e1714cedfa34c4c8b6e901fde85715a6a0e519e4ab6b267e6f170d7a
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.2180155Z No GitHub Actions cache found for key: setup-uv-2-x86_64-unknown-linux-gnu-ubuntu-24.04-3.12.3-f7c435f1e1714cedfa34c4c8b6e901fde85715a6a0e519e4ab6b267e6f170d7a
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.3279117Z ##[group]Run # --locked falla si uv.lock no corresponde a pyproject.toml: nadie instala «lo último».
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.3279656Z ^[[36;1m# --locked falla si uv.lock no corresponde a pyproject.toml: nadie instala «lo último».^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.3279985Z ^[[36;1muv sync --locked^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.3280183Z ^[[36;1mecho "$PWD/.venv/bin" >> "$GITHUB_PATH"^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.3280437Z ^[[36;1m# El archivo que usa Docker debe salir del mismo lock.^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.3280785Z ^[[36;1muv export --locked --no-dev --no-emit-project --no-header --format requirements-txt \^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.3281134Z ^[[36;1m  | diff -u requirements.lock -^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.7914687Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.7914956Z env:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.7915173Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.7915646Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.7915936Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.8044690Z Using CPython 3.12.3 interpreter at: /usr/bin/python3.12
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.8044975Z Creating virtual environment at: .venv
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.8057725Z Resolved 33 packages in 0.62ms
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.8827075Z Downloading sympy (6.0MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.8827327Z Downloading networkx (2.0MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.8829477Z Downloading pygments (1.2MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.8829853Z Downloading pydantic-core (2.1MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.8833124Z Downloading cfn-lint (5.4MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:12.8833572Z Downloading ruff (9.9MiB)
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.1515517Z  Downloaded pygments
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.2208692Z  Downloaded pydantic-core
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.2212313Z  Downloaded networkx
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.2726278Z  Downloaded sympy
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.2983632Z  Downloaded cfn-lint
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3073240Z  Downloaded ruff
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3074527Z Prepared 31 packages in 501ms
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3716870Z Installed 31 packages in 64ms
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3717353Z  + annotated-doc==0.0.6
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3717895Z  + annotated-types==0.8.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3718166Z  + anyio==4.16.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3718375Z  + certifi==2026.10.23
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3718609Z  + cfn-lint==1.57.2
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3718805Z  + click==8.5.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3718998Z  + fastapi==0.143.3
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3719196Z  + h11==0.16.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3719382Z  + httpcore==1.0.9
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3719568Z  + httpx==0.28.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3719763Z  + idna==3.20
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3719951Z  + iniconfig==2.3.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3720141Z  + jsonpatch==1.47
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3720333Z  + jsonpointer==3.12
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3720744Z  + mpmath==1.3.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3720933Z  + networkx==3.7
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3721140Z  + opentelemetry-api==1.45.2
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3721373Z  + packaging==26.3
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3721586Z  + pluggy==1.7.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3721797Z  + pydantic==2.14.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3722107Z  + pydantic-core==2.50.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3722308Z  + pygments==2.21.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3722508Z  + pytest==9.1.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3722717Z  + pyyaml==6.0.3
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3722906Z  + regex==2026.11.15
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3723119Z  + ruff==0.17.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3723322Z  + starlette==1.10.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3723528Z  + sympy==1.14.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3723755Z  + typing-extensions==4.16.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3724018Z  + typing-inspection==0.4.5
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.3724226Z  + uvicorn==0.54.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4095739Z Resolved 33 packages in 0.60ms
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4129840Z ##[group]Run ruff check .
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4130072Z ^[[36;1mruff check .^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4130249Z ^[[36;1mruff format --check .^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4130448Z ^[[36;1mcfn-lint infra/*.yaml^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4157422Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4157664Z env:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4157879Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4158149Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4158359Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4253862Z All checks passed!
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:13.4313453Z 7 files already formatted
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:15.9613979Z ##[group]Run pytest
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:15.9614194Z ^[[36;1mpytest^[[0m
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:15.9642742Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:15.9642991Z env:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:15.9643192Z   UV_PYTHON_INSTALL_DIR: /home/runner/work/_temp/uv-python-dir
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:15.9643456Z   UV_CACHE_DIR: /home/runner/work/_temp/setup-uv-cache
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:15.9643673Z ##[endgroup]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:16.9744839Z ============================= test session starts ==============================
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:16.9745513Z platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.7.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:16.9745991Z rootdir: /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:16.9746394Z configfile: pyproject.toml
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:16.9746663Z testpaths: tests
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:16.9746902Z plugins: anyio-4.16.0
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:16.9747146Z collected 23 items
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:16.9747284Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1471580Z tests/test_api.py .......F..F............                                [100%]
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1471927Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1472067Z =================================== FAILURES ===================================
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1472507Z ______ test_fallo_del_proveedor_devuelve_error_y_no_inventa_una_respuesta ______
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1472821Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1473025Z     def test_fallo_del_proveedor_devuelve_error_y_no_inventa_una_respuesta():
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1473440Z         with TestClient(crear_app(DobleCaido())) as cliente:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1473878Z             respuesta = cliente.post("/clasificar", json={"texto": "Caso ficticio de acceso"})
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1474281Z >       assert respuesta.status_code == 504
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1474535Z E       assert 200 == 504
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1474785Z E        +  where 200 = <Response [200 OK]>.status_code
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1474981Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1475081Z tests/test_api.py:101: AssertionError
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1475580Z ----------------------------- Captured stdout call -----------------------------
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1476598Z {"ts": "2026-12-30T23:24:17.070+00:00", "nivel": "INFO", "evento": "peticion", "request_id": "9d621d2b-ad80-4441-9973-c6b5dc218e87", "version": "desarrollo-local", "metodo": "POST", "ruta": "/clasificar", "estado": 200, "duracion_ms": 0.5, "modo": "doble", "proveedor_ms": 0.0, "categoria": "consulta", "prioridad": "media"}
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1477394Z _____________ test_el_log_de_un_fallo_guarda_el_codigo_y_el_estado _____________
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1477758Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1477902Z capsys = <_pytest.capture.CaptureFixture object at 0x7f70a9fdca40>
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1478084Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1478213Z     def test_el_log_de_un_fallo_guarda_el_codigo_y_el_estado(capsys):
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1478495Z         with TestClient(crear_app(DobleCaido())) as cliente:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1478776Z             cliente.post("/clasificar", json={"texto": "Caso ficticio"})
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1479145Z         peticion = next(r for r in lineas_de_log(capsys.readouterr().out) if r["evento"] == "peticion")
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1479530Z >       assert (peticion["nivel"], peticion["estado"], peticion["error"]) == (
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1479824Z                                                        ^^^^^^^^^^^^^^^^^
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1480027Z             "ERROR",
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1480172Z             504,
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1480325Z             "proveedor_timeout",
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1480489Z         )
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1480630Z E       KeyError: 'error'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1480732Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1480801Z tests/test_api.py:140: KeyError
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1481013Z =============================== warnings summary ===============================
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1481287Z .venv/lib/python3.12/site-packages/fastapi/testclient.py:1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1482138Z   /home/runner/work/thepower-cicd-aws/thepower-cicd-aws/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1482834Z     from starlette.testclient import TestClient as TestClient  # noqa
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1483022Z 
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1483179Z -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1483478Z =========================== short test summary info ============================
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1483887Z FAILED tests/test_api.py::test_fallo_del_proveedor_devuelve_error_y_no_inventa_una_respuesta - assert 200 == 504
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1484257Z  +  where 200 = <Response [200 OK]>.status_code
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1484586Z FAILED tests/test_api.py::test_el_log_de_un_fallo_guarda_el_codigo_y_el_estado - KeyError: 'error'
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.1484936Z =================== 2 failed, 21 passed, 1 warning in 0.60s ====================
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.2071661Z ##[error]Process completed with exit code 1.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.2170797Z Post job cleanup.
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.2797789Z [command]/usr/bin/git version
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.2825198Z git version 2.56.1
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.2846810Z Temporarily overriding HOME='/home/runner/work/_temp/963bb616-005b-4e8a-8ca2-5419ef75f71c' before making global git config changes
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.2848249Z Adding repository directory to the temporary git global config as a safe directory
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.2849930Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/thepower-cicd-aws/thepower-cicd-aws
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.2871253Z Removing SSH command configuration
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.2875249Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.2897515Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.3050662Z Removing HTTP extra header
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.3053987Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.3076759Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.3241130Z Removing includeIf entries pointing to credentials config files
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.3244230Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.3264750Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+comprobaciones / Lock, análisis, tests e imagen	UNKNOWN STEP	2026-12-30T23:24:17.3528435Z Cleaning up orphan processes
+CI obligatoria	UNKNOWN STEP	﻿2026-12-30T23:24:22.1143021Z Current runner version: '2.338.2'
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1162048Z ##[group]Runner Image Provisioner
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1162686Z Hosted Compute Agent
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1163063Z Version: 20261111.635
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1163450Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1163955Z Build Date: 2026-11-11T01:49:01Z
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1164436Z Worker ID: {28eb8d26-eaad-4b9a-b8b3-04dafb936349}
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1164905Z Region: centralus
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1165284Z Cloud: Azure
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1165634Z ##[endgroup]
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1166491Z ##[group]Operating System
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1167106Z Ubuntu
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1167482Z 24.04.5
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1167827Z LTS
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1168162Z ##[endgroup]
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1168551Z ##[group]Runner Image
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1168969Z Image: ubuntu-24.04
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1169321Z Version: 20261129.29.1
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1170154Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1171085Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1171695Z ##[endgroup]
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1172427Z ##[group]GITHUB_TOKEN Permissions
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1173662Z Contents: read
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1174018Z Metadata: read
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1174515Z ##[endgroup]
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1175837Z Secret source: Actions
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1176447Z Cache mode: write
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1177032Z Prepare workflow directory
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1409529Z Prepare all required actions
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.1494799Z Complete job name: CI obligatoria
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.2214363Z ##[group]Run test "$RESULTADO" = success
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.2214962Z ^[[36;1mtest "$RESULTADO" = success^[[0m
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.2915113Z shell: /usr/bin/bash -e {0}
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.2916014Z env:
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.2916404Z   RESULTADO: failure
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.2917047Z ##[endgroup]
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.3109175Z ##[error]Process completed with exit code 1.
+CI obligatoria	UNKNOWN STEP	2026-12-30T23:24:22.3219794Z Cleaning up orphan processes

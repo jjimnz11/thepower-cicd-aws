@@ -1,0 +1,105 @@
+{
+  "queryLanguage": "CWLI",
+  "results": [
+    [
+      {
+        "field": "version",
+        "value": "c01ba930fbcc5d384c2f1eaf932e2db95bc67db8"
+      },
+      {
+        "field": "estado",
+        "value": "200"
+      },
+      {
+        "field": "peticiones",
+        "value": "5"
+      },
+      {
+        "field": "p95_ms",
+        "value": "0.9"
+      }
+    ],
+    [
+      {
+        "field": "version",
+        "value": "c01ba930fbcc5d384c2f1eaf932e2db95bc67db8"
+      },
+      {
+        "field": "estado",
+        "value": "422"
+      },
+      {
+        "field": "peticiones",
+        "value": "2"
+      },
+      {
+        "field": "p95_ms",
+        "value": "0.6"
+      }
+    ],
+    [
+      {
+        "field": "version",
+        "value": "38062060c8aa113020fd0adb1eed7ac335a0b3ac"
+      },
+      {
+        "field": "estado",
+        "value": "500"
+      },
+      {
+        "field": "peticiones",
+        "value": "2"
+      },
+      {
+        "field": "p95_ms",
+        "value": "1.7"
+      }
+    ],
+    [
+      {
+        "field": "version",
+        "value": "38062060c8aa113020fd0adb1eed7ac335a0b3ac"
+      },
+      {
+        "field": "estado",
+        "value": "422"
+      },
+      {
+        "field": "peticiones",
+        "value": "1"
+      },
+      {
+        "field": "p95_ms",
+        "value": "0.7"
+      }
+    ],
+    [
+      {
+        "field": "version",
+        "value": "38062060c8aa113020fd0adb1eed7ac335a0b3ac"
+      },
+      {
+        "field": "estado",
+        "value": "200"
+      },
+      {
+        "field": "peticiones",
+        "value": "1"
+      },
+      {
+        "field": "p95_ms",
+        "value": "1.1"
+      }
+    ]
+  ],
+  "statistics": {
+    "recordsMatched": 11.0,
+    "recordsScanned": 96.0,
+    "estimatedRecordsSkipped": 0.0,
+    "bytesScanned": 27170.0,
+    "estimatedBytesSkipped": 0.0,
+    "logGroupsScanned": 1.0,
+    "resultCount": 5.0
+  },
+  "status": "Complete"
+}

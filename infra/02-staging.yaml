@@ -122,7 +122,7 @@ Resources:
       RetentionInDays: 7
 
   # Los logs son lineas JSON. Estos filtros convierten cada linea «peticion» en metricas
-  # sin instalar ningun agente: es la monitorizacion minima de la clase.
+  # sin instalar ningun agente: obtengo las metricas de mi aplicacion.
   MetricaPeticiones:
     Type: AWS::Logs::MetricFilter
     Properties:
